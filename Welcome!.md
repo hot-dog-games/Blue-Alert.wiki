@@ -3,6 +3,10 @@
 - And the index of sections.
 - License.
 
+# Command and Conquer Our Version
+
+-Description and screenshot
+
 # Team
 
 ## Lead: Marc Guillén
@@ -19,6 +23,40 @@
 
 ## QA: Alexandru Cercel
 
+-(pic and about me).
+
+-responsabilities.
+
 ## Programmer: Axel Alavedra
 
-Welcome to the Project-2 wiki!
+-(pic and about me).
+
+-responsabilities.
+
+## Game Designer: Alejandro París
+
+-(pic and about me).
+
+-responsabilities.
+
+## Artist: Laia Martínez
+
+-(pic and about me).
+
+-responsabilities.
+
+## UI Programmer: Alex Morales
+
+-(pic and about me).
+
+-responsabilities.
+
+## UI Programmer: Eric Navarro
+
+-(pic and about me).
+
+-responsabilities.
+
+# Index
+
+
