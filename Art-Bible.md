@@ -1,5 +1,6 @@
-The Art Bible is a document that will guide our team through all the art that we are going to apply to our game.
-The main objective of this Art Bible is to make as clear as possible where
+The main objective of this guide, is that all the team can consult and understand, without any problem,the artistic style that is going to be implemented in the game.
+
+Besides, it will be a point of reference to know when and where each asset should be used.
 
 # Index
 
