@@ -40,9 +40,9 @@
 -responsabilities.
 
 ## Artist: Laia Martínez
-* GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
+* GitHub: [LaiaMartinezMotis]()
 
-![Tengai Logo](https://www.instagram.com/p/Bc0O-phH7TI/).
+![Tengai Logo](https://drive.google.com/file/d/1MRFhlv5HRsvVgHY8pOvOs3dzRV8WrHex/view?usp=sharing).
 
 As the artist of the team I'm in charge of the audio and art of the game.
  
