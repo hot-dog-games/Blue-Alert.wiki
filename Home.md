@@ -66,3 +66,20 @@ To fulfill my responsibility I'll do weekly reviews to check the art and audio i
 -responsabilities.
 
 # Index
+
+
+# Social Media
+
+If you want to follow this journey with us, feel free to join us in our social media, so you can keep up with the latest updates!!
+
+In our twitter account, you will find weekly upgrades of our game, so you can see its progression.
+Meanwhile, on instagram and reddit we will mostly post gameplays and art pictures of the game.
+
+Be part of our team by commenting and sharing. We will love to have feedback from all of you!
+
+![twitter100](https://user-images.githubusercontent.com/36154539/53439984-bfe0bb80-3a03-11e9-9cdd-0f7536dcf944.png) 
+* Twitter: [@HotDogGames1](https://twitter.com/HotDogGames1)
+
+![instagram100](https://user-images.githubusercontent.com/36154539/53439996-c838f680-3a03-11e9-81e0-e7df1b7f9952.png)
+* Instagram: [@hotdoggames](https://www.instagram.com/hotdoggames/)
+
