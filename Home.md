@@ -42,7 +42,7 @@
 ## Artist: Laia Martínez
 * GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 
-![This is me](https://drive.google.com/file/d/1MRFhlv5HRsvVgHY8pOvOs3dzRV8WrHex/view?usp=sharing)
+![laia](https://user-images.githubusercontent.com/36154539/53438844-0ed92180-3a01-11e9-9c3a-22b0346a334c.png)
 
 As the artist of the team I'm in charge of the audio and art of the game.
  
