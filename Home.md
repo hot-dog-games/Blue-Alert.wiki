@@ -83,3 +83,9 @@ Be part of our team by commenting and sharing. We will love to have feedback fro
 ![instagram100](https://user-images.githubusercontent.com/36154539/53439996-c838f680-3a03-11e9-81e0-e7df1b7f9952.png)
 * Instagram: [@hotdoggames](https://www.instagram.com/hotdoggames/)
 
+![new100](https://user-images.githubusercontent.com/36154539/53442560-d68a1100-3a09-11e9-8dd7-47b0f837054d.png)
+* Reddit: ("")
+
+![gmail100](https://user-images.githubusercontent.com/36154539/53442550-d12cc680-3a09-11e9-933c-e883b41e4b86.png)
+* Gmail: hotdoggamess@gmail.com
+
