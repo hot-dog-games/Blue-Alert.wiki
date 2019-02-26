@@ -40,7 +40,7 @@
 -responsabilities.
 
 ## Artist: Laia Martínez
-
+* GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 -(pic and about me).
 
 -responsabilities.
