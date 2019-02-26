@@ -10,31 +10,31 @@
 # Team
 
 ## Lead: Marc Guillén
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
 
 ## Manager: Albert Cayuela
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
 
 ## QA: Alexandru Cercel
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
 
 ## Programmer: Axel Alavedra
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
 
 ## Game Designer: Alejandro París
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
@@ -43,16 +43,17 @@
 * GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 -(pic and about me).
 
--responsabilities.
+As the artist of the team I'm in charge of the audio and art of the game.
+My two main goals are: to make the game ad the art be one (cohesive art) and
 
 ## UI Programmer: Alex Morales
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
 
 ## UI Programmer: Eric Navarro
-
+* GitHub:
 -(pic and about me).
 
 -responsabilities.
