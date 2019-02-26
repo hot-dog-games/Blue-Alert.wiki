@@ -47,7 +47,7 @@
 As the artist of the team I'm in charge of the audio and art of the game.
  
 My two main goals are: 
-- Firts, to make the game and the art be as one (cohesive art).
+- First, to make the game and the art be as one (cohesive art).
 - Second, good audio/fx feedback.
  
 To fulfill my responsibility I'll do weekly reviews to check the art and audio implemented during the week.
