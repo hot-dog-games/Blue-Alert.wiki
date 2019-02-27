@@ -20,43 +20,43 @@
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg" width="250" height="250">
 
 * GitHub account: [Marcgs96](https://github.com/Marcgs96)
-
+---
 ### Manager: Albert Cayuela
 
 <img src= "" width="250" height="250">
 
 * GitHub account:
-
+---
 ### QA: Alexandru Cercel
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/drum_image.jpg" width="250" height="250">
 
 * GitHub account: [AlexandruC5](https://github.com/AlexandruC5)
-
+---
 ## Programmer: Axel Alavedra
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/axel_image.jpeg" width="250" height="250">
 
 * GitHub account: [AxelAlavedra](https://github.com/AxelAlavedra)
-
+---
 ### Game Designer: Alejandro París
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/aleja_image.jpg" width="250" height="250">
 
 * GitHub account: [AlejandroParis](https://github.com/AlejandroParis)
-
+---
 ### Artist: Laia Martínez
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/laia_image.png" width="250" height="250">
 
 * GitHub account: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
-
+---
 ### UI Programmer: Alex Morales
 
 <img src= "" width="250" height="250">
 
 * GitHub account: [AlexMG99](https://github.com/AlexMG99)
-
+---
 ### UI Programmer: Eric Navarro
 
 <img src= "" width="250" height="250">
