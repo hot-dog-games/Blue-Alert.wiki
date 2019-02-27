@@ -12,7 +12,7 @@
 # HotDogGames
 
 ![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/logo_image.jpg)
-_HotDogGames Logo._
+_HotDogGames logo._
 
 ## About us
 
