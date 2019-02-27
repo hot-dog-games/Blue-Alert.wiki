@@ -11,7 +11,7 @@
 
 # Team
 
-![teampic](Project-2/Wiki/Media/Images/team_image.jpg)
+![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
 
 ## Lead: Marc Guillén
 * GitHub: [Marcgs96](https://github.com/Marcgs96)
