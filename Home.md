@@ -15,9 +15,10 @@
 
 ## Lead: Marc Guillén
 * GitHub: [MarcGuillenSalto](https://github.com/Marcgs96)
--(pic and about me).
 
--responsabilities.
+[marcimage]()
+
+As the team lead I will make sure 
 
 ## Manager: Albert Cayuela
 * GitHub:
