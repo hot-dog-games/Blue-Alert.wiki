@@ -15,7 +15,7 @@
 - [Resources](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#resources)
 
 
-## Description
+# Description
 Most of the music and sounds that we will use in our game will be from the original Command & Conquere: Red Alert 2.
 As this game has no economic purpose, but educational. All audio rights are reserverd to Westwood Studios (the actual game developer).
 
@@ -23,13 +23,13 @@ As this game has no economic purpose, but educational. All audio rights are rese
 
 ### Animations
 
-## Implementation
+# Implementation
 
-## Samples
+# Samples
 
 ### Music
 ### Units
 ### Animations
 
-## Resources
+# Resources
 
