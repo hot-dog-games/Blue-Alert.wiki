@@ -14,7 +14,7 @@
 ![teampic](Project-2/Wiki/Media/Images/team_image.jpg)
 
 ## Lead: Marc Guillén
-* GitHub: [MarcGuillenSalto](https://github.com/Marcgs96)
+* GitHub: [Marcgs96](https://github.com/Marcgs96)
 
 [marcimage]()
 
