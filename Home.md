@@ -24,36 +24,24 @@
 <img src= "" width="250" height="250">
 
 * GitHub account:
--(pic and about me).
-
--responsabilities.
 
 ## QA: Alexandru Cercel
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/drum_image.jpg" width="250" height="250">
 
 * GitHub account:
--(pic and about me).
-
--responsabilities.
 
 ## Programmer: Axel Alavedra
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/axel_image.jpeg" width="250" height="250">
 
 * GitHub account: [AxelAlavedra](https://github.com/AxelAlavedra)
--(pic and about me).
-
--responsabilities.
 
 ## Game Designer: Alejandro París
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/aleja_image.jpg" width="250" height="250">
 
 * GitHub account:
--(pic and about me).
-
--responsabilities.
 
 ## Artist: Laia Martínez
 
@@ -65,19 +53,13 @@
 
 <img src= "" width="250" height="250">
 
-* GitHub:
--(pic and about me).
-
--responsabilities.
+* GitHub account:
 
 ## UI Programmer: Eric Navarro
 
 <img src= "" width="250" height="250">
 
 * GitHub account:
--(pic and about me).
-
--responsabilities.
 
 # Index
 
