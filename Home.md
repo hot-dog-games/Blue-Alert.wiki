@@ -41,7 +41,7 @@
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/aleja_image.jpg" width="250" height="250">
 
-* GitHub account:
+* GitHub account: [AlejandroParis](https://github.com/AlejandroParis)
 
 ## Artist: Laia Martínez
 
