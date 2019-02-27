@@ -45,7 +45,7 @@
 
 ## Artist: Laia Martínez
 
-<img src= "https://user-images.githubusercontent.com/36154539/53438844-0ed92180-3a01-11e9-9c3a-22b0346a334c.png" width="250" height="250">
+<img src= "https://user-images.githubusercontent.com/36154539/53438844-0ed92180-3a01-11e9-9c3a-22b0346a334c.png">
 
 * GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 
