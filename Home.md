@@ -5,7 +5,8 @@
 
 # Command and Conquer Our Version
 
-
+![gameimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candcourgame_image.jpg)
+_Command and Conquer: Red Alert 2 promotional image._
 
 -Description and screenshot
 
