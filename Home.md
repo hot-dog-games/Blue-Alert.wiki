@@ -11,6 +11,8 @@
 
 # Team
 
+![team image](Project-2/Wiki/Media/Images/team_image.jpg)
+
 ## Lead: Marc Guillén
 * GitHub:
 -(pic and about me).
