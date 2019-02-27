@@ -19,8 +19,6 @@
 
 * GitHub: [Marcgs96](https://github.com/Marcgs96)
 
-As the team lead I will make sure 
-
 ## Manager: Albert Cayuela
 * GitHub:
 -(pic and about me).
