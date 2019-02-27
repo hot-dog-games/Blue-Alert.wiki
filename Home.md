@@ -12,11 +12,12 @@
 # HotDogGames
 
 ![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/logo_image.jpg)
+_HotDogGames Logo._
 
 ## About us
 
 ![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
-_The HotDog Games team_
+_The HotDogGames team._
 
 ### Lead: Marc Guillén
 
