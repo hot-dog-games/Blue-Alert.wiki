@@ -16,6 +16,7 @@
 ## Lead: Marc Guillén
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg" width="250" height="250">
+
 * GitHub: [Marcgs96](https://github.com/Marcgs96)
 
 ## Manager: Albert Cayuela
