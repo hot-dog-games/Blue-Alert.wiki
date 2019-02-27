@@ -26,3 +26,82 @@ The storyline is an alternate history in which Albert Einstein goes back in time
 
 # Plot and narrative
 
+Albert Einstein travels back in time using a device called the Chronosphere in an attempt to aid humanity and rid the world of Adolf Hitler. Unfortunately, in his good intentions, a new power arises: the Soviets. After Stalin is defeated in the original game, Red Alert, a new Russian ruler is put in power by the Allies. Premier Romanov is the peaceful new leader. All is well again, or so it seems. Even though there are two separate storylines, the Allied story is considered canon because of the continuity in future games.
+
+## Allied Story
+
+In the Allied story, the player controls a soldier--known only as the Commander--who must defend America from the attack. After America is caught off-guard with a Soviet all-out attack, President Dugan orders retaliation with nuclear missiles, but Yuri stops the resistance using his mind control technology, causing the warheads to explode in the silo. Dugan then orders an emergency response team headed by General Ben Carville and the Commander.
+
+After liberating several key military bases in the western US, it is revealed that the President and several other key officials, including General Carville, have been mind-controlled by Yuri's Psychic Beacon. Lieutenant Eva is one of the people who isn't under Soviet control yet, so she and the Commander manage to swiftly destroy the Psychic Beacon and free the officials under control of Yuri. Unexpectedly, the Soviets respond to this resistance by completely obliterating Chicago with a nuclear warhead.
+
+Desperate, the US turns to their allies for help. France, Germany, and the United Kingdom all agree to help on one condition; the nuclear warheads in Poland must be destroyed. After destroying it--thanks to the Commander--the Allied is able to recapture many of the bases lost beforehand.
+
+In an effort to end the war, Albert Einstein has his Chronosphere built and a strike team made ready for teleportation to Moscow. The plan works, and Premier Romanov is captured. The war is over.
+
+## Soviet Story
+
+In the Soviet story, the player again takes control of a soldier known only as Comrade General. The game begins with the Comrade General being briefed by Premier Romanov himself, ordering the Comrade General to take over several key locations in the U.S., such as Washington, D.C., Florida, and New York City.
+
+After capturing these cities, America gains the allies France and Germany. They send soldiers over into Russia, but leave their homeland defenseless. Taking advantage of this, a strike against Paris is ordered. Along with many other victories in Europe, the Americans are left without allies.
+
+While all of this is happening, Yuri is slowly taking control of Premier Romanov's mind. Because of this, Yuri is promoted to the Premier's top military adviser. General Vladimir sees what Yuri is doing and flees to Washington, D.C. to help the Americans. However, two strike teams manage to recapture Vladimir and the U.S. President Dugan.
+
+It is uncovered that the U.S. is developing the Weather Control Device in the Virgin Islands. A naval attack is ordered on the islands by Yuri, and the device is destroyed before it can be activated.
+
+After the attack, Yuri is found to be a traitor and a civil war engages. A battle ensues in Moscow, where Yuri is housing his base. After destroying the base, Yuri is believed to die. Then, the Soviets capture the very last remaining Allied base in Alaska. The Soviets are victorious.
+
+## Main Characters
+
+### President Michael Dugan
+
+The President of the United States in Red Alert 2 is Michael Dugan. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled.
+
+### Major General Ben Carville
+
+Ben Carville is a Major General in the U.S. Army. He was born and raised in Texas, as evidenced by his thick accent. He is a veteran from previous wars, including one with the Soviets (he was in the game Red Alert: Retaliation). In Red Alert 2 he is killed by the suicide bombing of a Crazy Ivan, but later in Yuri's Revenge is revived (due to a time travel twist). Barry Corbin plays Ben Carville.
+
+### Lieutenant Eva Lee
+
+Eva Lee is the American adviser who mans most of the intelligence equipment, and briefs the player before most missions. During missions, she provides assistance, tips, and sometimes arranges for things to happen (units showing up, bases knowing about the Commander's arrival, etc). Despite the fact that she is merely an intelligence adviser, she is one of the most prominent characters in the game (she even shows a romantic interest in the player at the end of the Allied campaign). She is played by Athena Massey.
+
+### Special Agent Tanya Adams
+
+Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wührer. Tanya is a straightforward, disrespectful, but incredibly skilled person. She appears in many of the Allied missions, sometimes during mission cutscenes, but often as a special unit. Despite her original disrespect for leaders (such as Ben Carville, the Commander, and the President), as the game goes on she gradually begins to respect these people more and more. At the end, she even begins to take a romantic interest in the player.
+
+### Professor Albert Einstein
+
+Albert Einstein is the cause of many of the events in Red Alert 2, and its predecessors. In Command & Conquer: Red Alert, he found a way to go back in time and erased Adolf Hitler from existance. In Red Alert 2, he has develoepd many new technologies, such as Prism technology (which utilizes light power to an extent that it can destroy units and buildings), Chronosphere (a teleportation device), a Weather Control Device, and Mirage Tanks (which can appear to be trees to the opponent).
+
+### Premier Alexander Romanov
+
+Alexander Romanov is the Premier of the Soviet Union, the leader after the death of Joseph Stalin in Red Alert. Romanov is rather insane, but some of this eccentricity is due to his adviser being Yuri. Romanov has a small turtle named Sam, after Uncle Sam of the United States. Although he is portrayed as ruthless, Romanov is more of a comic relief character. In the Soviet campaign, Yuri gradually takes control of Romanov by slowly deteriorating his mental state. Alexander Romanov is played by Nicholas Worth.
+
+### General Vladimir
+
+General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
+
+### Lieutenant Zofia
+
+Zofia is the Russian intelligence adviser. She is technically the Soviet counterpart of Lieutenant Eva Lee. She differs from Eva in that she does not play a large role other than a military adviser. She is loyal and acclaimed in the Soviet Union; she especially displays this loyalty towards the player and Romanov. She is played by Aleksandra Kaniak.
+
+### Yuri
+
+Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Romanov, as he is much more evil and intelligent. He is capable of mind-control, making him incredibly dangerous. He displays this skill quite a lot throughout the single player campaign (and is available as a unit for the Soviet faction). He is one of the most serious characters in an otherwise comical game. Yuri is played by Udo Kier.
+
+## Factions
+
+### Allied Factions
+
+*United States (Paratroopers)
+*United Kingdom (British Sniper)
+*France (Grand Cannon)
+*Germany (Tank Destroyer)
+*Korea (Black Eagle Jet)
+
+### Soviet Factions
+
+*Soviet Union (Yuri)
+*Libya (Demolition Truck)
+*Cuba (Terrorist)
+*Iraq (Desolator)
+
