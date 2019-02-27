@@ -11,6 +11,8 @@
 
 # HotDogGames
 
+![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/logo_image.jpg)
+
 ## About us
 
 ![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
