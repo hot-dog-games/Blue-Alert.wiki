@@ -92,16 +92,16 @@ Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Roman
 
 ### Allied Factions
 
-*United States (Paratroopers)
-*United Kingdom (British Sniper)
-*France (Grand Cannon)
-*Germany (Tank Destroyer)
-*Korea (Black Eagle Jet)
+* United States (Paratroopers)
+* United Kingdom (British Sniper)
+* France (Grand Cannon)
+* Germany (Tank Destroyer)
+* Korea (Black Eagle Jet)
 
 ### Soviet Factions
 
-*Soviet Union (Yuri)
-*Libya (Demolition Truck)
-*Cuba (Terrorist)
-*Iraq (Desolator)
+* Soviet Union (Yuri)
+* Libya (Demolition Truck)
+* Cuba (Terrorist)
+* Iraq (Desolator)
 
