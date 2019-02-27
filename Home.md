@@ -15,7 +15,7 @@
 
 ## Lead: Marc Guillén
 
-![marc](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg =250x250)
+![marc](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg){:height="250px" width="250px"}
 
 * GitHub: [Marcgs96](https://github.com/Marcgs96)
 
