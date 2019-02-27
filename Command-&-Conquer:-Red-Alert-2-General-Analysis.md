@@ -10,6 +10,8 @@ Command & Conquer: Red Alert 2, is a PC Real-Time Strategy game with a Sci-Fi Th
 
 The storyline is an alternate history in which Albert Einstein goes back in time and erases Adolf Hitler from existence, causing a new uprising in power; the Soviets.
 
+## The RTS genre
+
 ## Similar games
 
 ### OpenRA
