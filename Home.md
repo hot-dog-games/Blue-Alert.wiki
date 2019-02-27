@@ -89,7 +89,7 @@ Be part of our team by commenting and sharing. We will love to have feedback fro
 ![gmail100](https://user-images.githubusercontent.com/36154539/53442550-d12cc680-3a09-11e9-933c-e883b41e4b86.png)
 * Gmail: hotdoggamess@gmail.com
 
-#License
+# License
 
 MIT License
 
