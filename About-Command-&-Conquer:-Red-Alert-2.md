@@ -4,7 +4,7 @@
 - Plot and narrative. Add screenshots as reference.
 
 # Command & Conquer: Red Alert 2
-[gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candc_image.jpg)
+![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candc_image.jpg)
 
 Command & Conquer: Red Alert 2, is a PC Real-Time Strategy game with a Sci-Fi Thematic. Developed by Westwood Studios and published by EA Games on October 20, 2000.
 
