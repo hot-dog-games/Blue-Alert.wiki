@@ -14,9 +14,10 @@
 ![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
 
 ## Lead: Marc Guillén
-* GitHub: [Marcgs96](https://github.com/Marcgs96)
 
-[marcimage]()
+![marc](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg)
+
+* GitHub: [Marcgs96](https://github.com/Marcgs96)
 
 As the team lead I will make sure 
 
