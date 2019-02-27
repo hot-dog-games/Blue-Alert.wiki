@@ -14,6 +14,7 @@
 ## About us
 
 ![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
+_The HotDog Games team_
 
 ### Lead: Marc Guillén
 
