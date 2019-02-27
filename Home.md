@@ -29,7 +29,7 @@
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/drum_image.jpg" width="250" height="250">
 
-* GitHub account:
+* GitHub account: [AlexandruC5](https://github.com/AlexandruC5)
 
 ## Programmer: Axel Alavedra
 
