@@ -53,7 +53,7 @@
 
 <img src= "" width="250" height="250">
 
-* GitHub account:
+* GitHub account: [AlexMG99](https://github.com/AlexMG99)
 
 ## UI Programmer: Eric Navarro
 
