@@ -46,9 +46,9 @@ As the team lead I will make sure
 
 ## Artist: Laia Martínez
 
-* GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
-
 ![laia](https://user-images.githubusercontent.com/36154539/53438844-0ed92180-3a01-11e9-9c3a-22b0346a334c.png)
+
+* GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 
 ## UI Programmer: Alex Morales
 * GitHub:
