@@ -1,8 +1,7 @@
-- Genre, compare to similar games, market positioning.
-- Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
-- History of the game: Original creators, versions, date of release, hardware, etc.
-- Plot and narrative. Add screenshots as reference.
+# Content
 
+
+---
 # Command & Conquer: Red Alert 2
 ![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candc_image.jpg)
 
