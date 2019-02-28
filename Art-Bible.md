@@ -4,6 +4,27 @@ Besides, it will be a point of reference to know when and where each asset shoul
 
 # Index
 
-- References
+- [Definition](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#definition)
+- [Art](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art)
+
+  * [Units](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#units)
+  * [Scenarios](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#scenarios)
+
 - UI
-- 
+
+  * [Main Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#mainmenu)
+  * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#ingame)
+  * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pausemenu)
+
+# Definition
+
+# Art
+
+  ## Units
+  ## Scenarios
+
+# UI
+
+  ## Main Menu
+  ## In Game
+  ## Pause Menu
