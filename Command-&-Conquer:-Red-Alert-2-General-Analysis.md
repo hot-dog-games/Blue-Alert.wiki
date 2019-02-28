@@ -11,25 +11,13 @@ The storyline is an alternate history in which Albert Einstein goes back in time
 
 ## The RTS genre
 
-## Similar games
+## History of the game
 
-### OpenRA
-
-### Widelands
-
-### Age of Mithology
-
-## Market Positioning
-
-# Technical profile
-
-# History of the game
-
-# Plot and narrative
+## Plot and narrative
 
 Albert Einstein travels back in time using a device called the Chronosphere in an attempt to aid humanity and rid the world of Adolf Hitler. Unfortunately, in his good intentions, a new power arises: the Soviets. After Stalin is defeated in the original game, Red Alert, a new Russian ruler is put in power by the Allies. Premier Romanov is the peaceful new leader. All is well again, or so it seems. Even though there are two separate storylines, the Allied story is considered canon because of the continuity in future games.
 
-## Allied Story
+### Allied Story
 
 In the Allied story, the player controls a soldier--known only as the Commander--who must defend America from the attack. After America is caught off-guard with a Soviet all-out attack, President Dugan orders retaliation with nuclear missiles, but Yuri stops the resistance using his mind control technology, causing the warheads to explode in the silo. Dugan then orders an emergency response team headed by General Ben Carville and the Commander.
 
@@ -39,7 +27,7 @@ Desperate, the US turns to their allies for help. France, Germany, and the Unite
 
 In an effort to end the war, Albert Einstein has his Chronosphere built and a strike team made ready for teleportation to Moscow. The plan works, and Premier Romanov is captured. The war is over.
 
-## Soviet Story
+### Soviet Story
 
 In the Soviet story, the player again takes control of a soldier known only as Comrade General. The game begins with the Comrade General being briefed by Premier Romanov himself, ordering the Comrade General to take over several key locations in the U.S., such as Washington, D.C., Florida, and New York City.
 
@@ -51,7 +39,7 @@ It is uncovered that the U.S. is developing the Weather Control Device in the Vi
 
 After the attack, Yuri is found to be a traitor and a civil war engages. A battle ensues in Moscow, where Yuri is housing his base. After destroying the base, Yuri is believed to die. Then, the Soviets capture the very last remaining Allied base in Alaska. The Soviets are victorious.
 
-## Main Characters
+### Main Characters
 
 ### President Michael Dugan
 
@@ -89,7 +77,7 @@ Zofia is the Russian intelligence adviser. She is technically the Soviet counter
 
 Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Romanov, as he is much more evil and intelligent. He is capable of mind-control, making him incredibly dangerous. He displays this skill quite a lot throughout the single player campaign (and is available as a unit for the Soviet faction). He is one of the most serious characters in an otherwise comical game. Yuri is played by Udo Kier.
 
-## Factions
+### Factions
 
 ### Allied Factions
 
@@ -105,4 +93,16 @@ Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Roman
 * Libya (Demolition Truck)
 * Cuba (Terrorist)
 * Iraq (Desolator)
+
+## Similar games
+
+### OpenRA
+
+### Widelands
+
+### Age of Mithology
+
+## Technical profile
+
+## Market Positioning
 
