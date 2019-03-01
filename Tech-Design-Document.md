@@ -28,7 +28,7 @@ We will implement a release branch also, that will be worked on during the stabi
 
 # Version List
 # External Libraries
-stl brofiler pugixml
+sdl stl pugixml brofiler ?
 # Target Hardware
 # Performance budgets
 # Build Delivery Method
