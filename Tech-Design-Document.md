@@ -1,9 +1,11 @@
+# Index
 # Overview
-* UML
-* Code Style
-* Target Hardware
-* Performance budgets
-* Branching Policy
-* Version List
-* External Libraries
-* Build Delivery Method
+# Main Functionalities
+# UML
+# Code Style Guide
+# Branching Policy
+# Version List
+# External Libraries
+# Target Hardware
+# Performance budgets
+# Build Delivery Method
