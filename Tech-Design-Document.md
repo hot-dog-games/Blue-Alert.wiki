@@ -12,6 +12,11 @@
 
 # Overview
 # Main Functionalities
+* Randomized map creation
+* Automated pathing and figthing of units
+* Unit and base upgrading
+* Energy based battle system
+
 # UML
 # Code Style Guide
 # Branching Policy
