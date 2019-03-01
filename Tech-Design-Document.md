@@ -20,6 +20,8 @@
 # UML
 # Code Style Guide
 # Branching Policy
+The branching method we use on this project is the basic GitFlow method but with short-lived feature branches, to prevent conflicts on merge. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
+
 # Version List
 # External Libraries
 # Target Hardware
