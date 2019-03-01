@@ -28,6 +28,7 @@ We will implement a release branch also, that will be worked on during the stabi
 
 # Version List
 # External Libraries
+stl brofiler pugixml
 # Target Hardware
 # Performance budgets
 # Build Delivery Method
