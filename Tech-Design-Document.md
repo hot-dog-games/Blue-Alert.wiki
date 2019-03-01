@@ -24,7 +24,7 @@ The branching method we use on this project is the basic GitFlow method but with
 When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
 On the main branch we will always keep a functional version of the game.
 
-We will implement a release branch also, that will be worked on during the stability phases of each release, only fixes will be applied to that branch, no new content, and by the end it will be merged to main and development.
+We will implement a release branch also, that will be worked on during the stabilization phases of each release, only fixes will be applied to that branch, no new content, and by the end it will be merged to main and development.
 
 # Version List
 # External Libraries
