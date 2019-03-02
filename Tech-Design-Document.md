@@ -77,9 +77,15 @@ Also, if a bug is found on a release thats already in master, we will branch a h
 
 # Version List
 ### 0.1
-### 0.1
-### 0.1
-### 0.1
+### 0.2
+### 0.3
+### 0.4
+### 0.5
+### 0.6
+### 0.7
+### 0.8
+### 0.9
+### 1.0
 # External Libraries
 For external libraries we will use the following:
 * SDL
