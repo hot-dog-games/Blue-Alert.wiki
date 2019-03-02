@@ -163,8 +163,8 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 
 * Additional Multiplayer Requirements (for 3-8 players)
 
- * Pentium II 450 or better
- * 128 MB of RAM
+  * Pentium II 450 or better
+  * 128 MB of RAM
 
 ## Market Positioning
 
