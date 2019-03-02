@@ -142,6 +142,7 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 
 ## Technical profile
 
+* Single Player Requirements
 
 | **Hardware** | **Recommended requirements** |
 | ------------- |-------------   |
@@ -154,6 +155,16 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 | **Storage**       | 200 MB of additional hard drive space |
 | **OS**            | Windows 95, 98, NT 6.0, 2000, or Millennium |
 
+* Multiplayer Requirements
+
+  * 56 Kbps Modem
+  * TCP/IP Internet Connection or LAN w/ IPX
+  * ISP for Internet Play
+
+* Additional Multiplayer Requirements (for 3-8 players)
+
+ * Pentium II 450 or better
+ * 128 MB of RAM
 
 ## Market Positioning
 
