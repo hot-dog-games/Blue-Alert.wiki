@@ -20,11 +20,14 @@
 # UML
 # Code Style Guide
 # Branching Policy
-The branching method we will use on this project is the basic GitFlow method but with short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
-When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
-On the main branch we will always keep a functional version of the game.
+The branching method we will use on this project is the basic GitFlow method.
+* Master branch will always have a functional version of the game. No pushes will be done to this branch, and it will only pull from release branch when the release of that version is finished.
+* Development branch, this will be the branch where all the new features added to the game will be added, and because of that, it will be quite an unstable branch.
+* Release branch, this branch will pull from development when all the features needed for a release are finished and we start the stabilization phase. Only fixes will be applied to this branch, no new content. When a release is stabilized, it will be merged back to development and master.
+* Feature branches are personal and for each task that needs to be done on the project.
 
-We will implement a release branch also, that will be worked on during the stabilization phases of each release, only fixes will be applied to that branch, no new content, and by the end it will be merged to main and development.
+We will try short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
+When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
 
 # Version List
 # External Libraries
