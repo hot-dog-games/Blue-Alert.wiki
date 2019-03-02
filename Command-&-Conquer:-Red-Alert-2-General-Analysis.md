@@ -34,6 +34,18 @@ The storyline is an alternate history in which Albert Einstein goes back in time
 
 ## History of the game
 
+Command & Conquer: Red Alert 2 is the follow-up to Command & Conquer: Red Alert. It was published by EA Games and developed by Westwood Studios on October 20, 2000. The game features fully-acted cutscenes that are purposely in a B-movie cheesy style. The game had an expansion pack, Command & Conquer: Yuri's Revenge, along with a sequel, Command & Conquer: Red Alert 3. Red Alert 2 is also included in Command & Conquer: The First Decade. The storyline is an alternate history in which Albert Einstein goes back in time and erases Adolf Hitler from existence, causing a new uprising in power; the Soviets.
+
+| **Command & Conquer: Red Alert 2** |
+| ------------- |-------------   |
+| **Developer**     | Westwood Studios  |
+| **Publisher**     | Dustin Browder    |
+| **Composer**      | Frank Klepacki    |
+| **Engine**        | 1.006 may 25 of 2001    |
+| **Platform**           | Microsoft Windows |
+| **Release date**         | 23-10-2000 in NA / 27-10-200 in EU |
+| **Genre**       | Real-Time-Strategy |
+
 ## Plot and narrative
 
 Albert Einstein travels back in time using a device called the Chronosphere in an attempt to aid humanity and rid the world of Adolf Hitler. Unfortunately, in his good intentions, a new power arises: the Soviets. After Stalin is defeated in the original game, Red Alert, a new Russian ruler is put in power by the Allies. Premier Romanov is the peaceful new leader. All is well again, or so it seems. Even though there are two separate storylines, the Allied story is considered canon because of the continuity in future games.
