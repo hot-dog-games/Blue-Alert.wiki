@@ -19,13 +19,15 @@
 Most of the music and sounds that we will use in our game will be from the original Command & Conquere: Red Alert 2.
 As this game has no economic purpose, but educational, all audio rights are reserverd to Frank Klepacki and Westwood Studios (the actual game developer).
 
-We have choosen to maintan the same soundtrack because it has the power to keep the player immers on the battel and it fits perfectly on the game we want to create.
+We have choosen to maintain the same soundtrack because it has the power to keep the player immersed on the battel and it fits perfectly on the game we want to create.
 
 
 ### Music
  
- * Genre: The themes implemented are classified as heavy metal. We have distributed them, so each part of the gamplay has 
-   a music that maches with it.
+ * Genre: The themes implemented are classified as heavy metal, you will be able to listen to heavy metal guitar's solos 
+   along with fast rhythms, which will create a high-energy atmosphere. 
+   
+   We have distributed them, so each part of the gameplay has a music that maches with it.
 
  * Feeling: 
 
@@ -33,7 +35,6 @@ We have choosen to maintan the same soundtrack because it has the power to keep 
    character's (enemies and friendly units) sounds along with the UI's. 
 
 
- 
 
 ### Animations
 
