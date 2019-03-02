@@ -1,5 +1,5 @@
 # Index
-*[Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis)
+* [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis)
   * [The RTS genre](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#The-RTS-genre)
   * [Command & Conquer: Red Alert 2](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Command-&-Conquer:-Red-Alert-2)
     * [History of the game](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#History-of-the-game)
