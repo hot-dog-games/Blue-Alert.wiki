@@ -1,6 +1,6 @@
 # Index
 
-* [The RTS genre](https://github.com/hot-dog-games/Project-2/wiki/Command-Conquer-Red-Alert-2-General-Analysis#The-RTS-genre)
+* [The RTS genre](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#The-RTS-genre)
 * [Main Functionalities](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#main-functionalities)
 * [UML](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#uml)
 * [Code Style Guide](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#code-style-guide)
