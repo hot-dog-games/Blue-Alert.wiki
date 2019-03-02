@@ -145,9 +145,13 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 
 | Hardware| Recommended requirements|
 | ------------- |-------------   |
-| Processor     | Pentium II 266 |
-| RAM Capacity  | 64 MB          |
-| VRAM Capacity | 2 MB           |
+| **Processor**     | Pentium II 266  |
+| **RAM Capacity**  | 64 MB           |
+| **GPU**           | * 2 MB 
+* 3D Hardware acceleration (optional) |
+| **Resolution**    | 16 bit color    |
+| **ODD             | 4X CD-ROM drive |
+
 
 ## Market Positioning
 
