@@ -95,6 +95,8 @@ Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Roman
 * Cuba (Terrorist)
 * Iraq (Desolator)
 
+## Gameplay
+
 ## Similar games
 
 ### OpenRA
