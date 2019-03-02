@@ -1,0 +1,8 @@
+# Workflows
+## Pre-Production
+## Aplha
+## Beta
+## Software to be used
+# Milestone delivery protocol
+# Bug properties
+# Process for Quality Testing
