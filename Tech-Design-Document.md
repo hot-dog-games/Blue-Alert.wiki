@@ -1,4 +1,4 @@
-# Index
+# Content
 * [Overview](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#overview)
 * [Main Functionalities](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#main-functionalities)
 * [UML](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#uml)
