@@ -2,14 +2,14 @@
 
 
 ---
+# The RTS genre
+
 # Command & Conquer: Red Alert 2
 ![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candc_image.jpg)
 
 Command & Conquer: Red Alert 2, is a PC Real-Time Strategy game with a Sci-Fi Thematic. Developed by Westwood Studios and published by EA Games on October 20, 2000.
 
 The storyline is an alternate history in which Albert Einstein goes back in time and erases Adolf Hitler from existence, causing a new uprising in power; the Soviets.
-
-## The RTS genre
 
 ## History of the game
 
@@ -45,8 +45,6 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 * **President Michael Dugan** 
 
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
-
-
 
 ### Major General Ben Carville
 
