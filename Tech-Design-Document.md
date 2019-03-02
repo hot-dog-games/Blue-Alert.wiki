@@ -28,6 +28,7 @@ The branching method we will use on this project is the basic GitFlow method.
 
 We will try short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
 When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
+Also, if a bug is found on a release thats already in master, we will branch a hotfix from master and work on the fixes there. Once the fix is done, the fix will be merged to master and development.
 
 # Version List
 # External Libraries
