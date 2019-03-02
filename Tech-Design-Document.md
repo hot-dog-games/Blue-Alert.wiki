@@ -25,7 +25,7 @@ The branching method we will use on this project is the basic GitFlow method.
 * Development branch, this will be the branch where all the new features added to the game will be added, and because of that, it will be quite an unstable branch.
 * Release branch, this branch will pull from development when all the features needed for a release are finished and we start the stabilization phase. Only fixes will be applied to this branch, no new content. When a release is stabilized, it will be merged back to development and master.
 * Feature branches are personal and for each task that needs to be done on the project.
-
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/TDD/gitflow.png)
 We will try short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
 When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
 Also, if a bug is found on a release thats already in master, we will branch a hotfix from master and work on the fixes there. Once the fix is done, the fix will be merged to master and development.
