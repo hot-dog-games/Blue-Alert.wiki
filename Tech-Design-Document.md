@@ -19,6 +19,26 @@
 
 # UML
 # Code Style Guide
+
+* All header files should use #define to prevent multiple inclusion. The format of the name should be _<FILENAME>_H_.
+```
+#ifndef _EXAMPLE_H_
+#define _EXAMPLE_H_
+
+...
+
+#endif  // _EXAMPLE_H_
+```
+
+* Include order should be the following: C library, C++ library, external libraries .h, this project .h.
+A blank line should be used to separate each section of the includes.
+```
+#include <vector>
+
+#include "SDL\include\SDL_rect.h"
+
+#include "Entity.h"
+```
 # Branching Policy
 The branching method we will use on this project is the basic GitFlow method.
 * Master branch will always have a functional version of the game. No pushes will be done to this branch, and it will only pull from release branch when the release of that version is finished.
