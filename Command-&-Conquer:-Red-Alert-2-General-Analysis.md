@@ -142,5 +142,12 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 
 ## Technical profile
 
+
+| Hardware| Recommended requirements|
+| ------------- |-------------   |
+| Processor     | Pentium II 266 |
+| RAM Capacity  | 64 MB          |
+| VRAM Capacity | 2 MB           |
+
 ## Market Positioning
 
