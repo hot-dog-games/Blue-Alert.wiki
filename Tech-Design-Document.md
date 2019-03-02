@@ -41,7 +41,7 @@ For external libraries we will use the following:
 * STL
 * pugixml
 * Brofiler
-sdl stl pugixml brofiler ?
+
 # Target Hardware
 # Performance budgets
 # Build Delivery Method
