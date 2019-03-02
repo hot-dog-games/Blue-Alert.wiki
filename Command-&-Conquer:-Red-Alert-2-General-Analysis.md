@@ -6,6 +6,7 @@
     * [2.1. Allied Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Allied-Story)
     * [2.2. Soviet Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Soviet-Story)
     * [2.3. Main Characters](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Main-Characters)
+    * [2.3. Faction](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Factions)
 
 
 ---
