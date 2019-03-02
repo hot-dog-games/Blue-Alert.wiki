@@ -76,6 +76,10 @@ When a feature is finished, it will require a pull request to development, where
 Also, if a bug is found on a release thats already in master, we will branch a hotfix from master and work on the fixes there. Once the fix is done, the fix will be merged to master and development.
 
 # Version List
+### 0.1
+### 0.1
+### 0.1
+### 0.1
 # External Libraries
 For external libraries we will use the following:
 * SDL
