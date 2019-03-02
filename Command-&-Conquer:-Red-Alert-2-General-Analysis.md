@@ -1,11 +1,11 @@
 # Index
 * [The RTS genre](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#The-RTS-genre)
 * [Command & Conquer: Red Alert 2](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Command-&-Conquer:-Red-Alert-2)
-  * [1.-History of the game](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#History-of-the-game)
-  * [2.-Plot and narrative](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Plot-and-narrative)
-    * [2.1.-Allied Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Allied-Story)
-    * [2.2.-Soviet Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Soviet-Story)
-    * [2.3.-Main Characters](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Main-Characters)
+  * [1. History of the game](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#History-of-the-game)
+  * [2. Plot and narrative](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Plot-and-narrative)
+    * [2.1. Allied Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Allied-Story)
+    * [2.2. Soviet Story](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Soviet-Story)
+    * [2.3. Main Characters](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Main-Characters)
 
 
 ---
