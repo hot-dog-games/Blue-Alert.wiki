@@ -20,7 +20,7 @@
 # UML
 # Code Style Guide
 
-* All header files should use #define to prevent multiple inclusion. The format of the name should be _FILENAME_H_.
+* All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
 #ifndef _EXAMPLE_H_
 #define _EXAMPLE_H_
