@@ -38,6 +38,9 @@ We have choosen to maintain the same soundtrack because it has the power to keep
 
 ### Animations
 
+ * Allied & enemy units: All the units will hav e
+ 
+ 
 
 # References
 
