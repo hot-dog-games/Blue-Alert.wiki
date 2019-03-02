@@ -36,6 +36,11 @@ Also, if a bug is found on a release thats already in master, we will branch a h
 
 # Version List
 # External Libraries
+For external libraries we will use the following:
+* SDL
+* STL
+* pugixml
+* Brofiler
 sdl stl pugixml brofiler ?
 # Target Hardware
 # Performance budgets
