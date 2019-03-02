@@ -147,10 +147,12 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 | ------------- |-------------   |
 | **Processor**     | Pentium II 266  |
 | **RAM Capacity**  | 64 MB           |
-| **GPU**           | * 2 MB 
-* 3D Hardware acceleration (optional) |
+| **GPU**           | * 2 MB          |
 | **Resolution**    | 16 bit color    |
-| **ODD             | 4X CD-ROM drive |
+| **ODD**           | 4X CD-ROM drive |
+| **Sound**         | Direct Sound Compliant Sound Card |
+| **Storage**       | 200 MB of additional hard drive space |
+| **OS**            | Windows 95, 98, NT 6.0, 2000, or Millennium |
 
 
 ## Market Positioning
