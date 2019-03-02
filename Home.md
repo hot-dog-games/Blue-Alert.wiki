@@ -96,7 +96,7 @@ Be part of our team by commenting and sharing. We will love to have feedback fro
 ```
 MIT License
 
-Copyright (c) 2018 DevCrumbs
+Copyright (c) 2018 HotDogGames
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
