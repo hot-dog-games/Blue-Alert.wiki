@@ -17,40 +17,42 @@
 
 # Description
 Most of the music and sounds that we will use in our game will be from the original Command & Conquere: Red Alert 2.
-As this game has no economic purpose, but educational. All audio rights are reserverd to Westwood Studios (the actual game developer).
+As this game has no economic purpose, but educational, all audio rights are reserverd to Frank Klepacki and Westwood Studios (the actual game developer).
+
+We have choosen to maintan the same soundtrack because it has the power to keep the player immers on the battel and it fits perfectly on the game we want to create.
+
 
 ### Music
+ 
+ * Genre: The themes implemented are classified as heavy metal. We have distributed them, so each part of the gamplay has 
+   a music that maches with it.
 
-The soundtrack of the original Command & Conquer: Red Alert 2, was composed by Frank Klepacki, well-known for his work on the the C&C franchise. 
+ * Feeling: 
 
-The list of the songs included on the game are:
+ * Implementation: As a principal layer, we will always have the music palying, on top of it, will be applied the 
+   character's (enemies and friendly units) sounds along with the UI's. 
 
-   1. Hell March 2 (3:45)
-   2. Industrofunk (3:13)
-   3. Ready the Army (4:58)
-   4. Grinder (2:28)
-   5. In Deep (3:25)
-   6. Motorized (4:03)
-   7. Power (3:59)
-   8. 200 Meters (4:13)
-   9. Destroy (4:35)
-   10. Burn (4:38)
-   11. Probing (4:19)
-   12. Blow It Up (3:12)
-   13. Eagle Hunter (4:17)
-   14. Fortification (4:03)
-   15. Jank (3:47)
-   16. C&C In the House (4:07)
+
+ 
 
 ### Animations
+
+
+# References
+
 
 # Implementation
 
 # Samples
 
 ### Music
+
+  * All the music played on the game is here.
+
+
 ### Units
+
 ### Animations
 
-# Resources
+
 
