@@ -21,6 +21,27 @@ As this game has no economic purpose, but educational. All audio rights are rese
 
 ### Music
 
+The soundtrack of the original Command & Conquer: Red Alert 2, was composed by Frank Klepacki, well-known for his work on the the C&C franchise. 
+
+The list of the songs included on the game are:
+
+   1. Hell March 2 (3:45)
+   2. Industrofunk (3:13)
+   3. Ready the Army (4:58)
+   4. Grinder (2:28)
+   5. In Deep (3:25)
+   6. Motorized (4:03)
+   7. Power (3:59)
+   8. 200 Meters (4:13)
+   9. Destroy (4:35)
+   10. Burn (4:38)
+   11. Probing (4:19)
+   12. Blow It Up (3:12)
+   13. Eagle Hunter (4:17)
+   14. Fortification (4:03)
+   15. Jank (3:47)
+   16. C&C In the House (4:07)
+
 ### Animations
 
 # Implementation
