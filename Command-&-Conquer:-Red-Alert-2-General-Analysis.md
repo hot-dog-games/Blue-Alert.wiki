@@ -207,4 +207,4 @@ Empire Earth by Stainless Steel Studios is a Real-time Strategy (RTS) video game
 | **Next Generation**       | US | 4/5   |
 | **PC Gamer UK**           | GB | 92%   |
 | **PC Gamer US**           | US | 85%   |
-| **PC <one**               | US | 82%   |
+| **PC zone**               | US | 82%   |
