@@ -41,7 +41,8 @@ Command & Conquer: Red Alert 2 is the follow-up to Command & Conquer: Red Alert.
 | **Developer**     | Westwood Studios  |
 | **Publisher**     | Dustin Browder    |
 | **Composer**      | Frank Klepacki    |
-| **Engine**        | 1.006 may 25 of 2001    |
+| **Engine**        | Tiberian Sun modified |
+| **Last Version**        | 1.006 may 25 of 2001    |
 | **Platform**      | Microsoft Windows |
 | **Release date**  | 23-10-2000 in NA / 27-10-200 in EU |
 | **Genre**         | Real-Time-Strategy |
