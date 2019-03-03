@@ -85,6 +85,7 @@ if( condition ){
 ```
 The if and else should be in separate lines. 
 ```
+// Good format
 if (condition) {
   ...
 } else if (other_condition) {
