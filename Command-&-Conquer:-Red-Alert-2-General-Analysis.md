@@ -61,7 +61,8 @@ Albert Einstein travels back in time using a device called the Chronosphere in a
 
 In the Allied story, the player controls a soldier--known only as the Commander--who must defend America from the attack. After America is caught off-guard with a Soviet all-out attack, President Dugan orders retaliation with nuclear missiles, but Yuri stops the resistance using his mind control technology, causing the warheads to explode in the silo. Dugan then orders an emergency response team headed by General Ben Carville and the Commander.
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/allied_image.jpg" width="200" height="180" align= "right">
+![allied](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/allied_image.jpg)
+_Allied faction simbol._
 
 After liberating several key military bases in the western US, it is revealed that the President and several other key officials, including General Carville, have been mind-controlled by Yuri's Psychic Beacon. Lieutenant Eva is one of the people who isn't under Soviet control yet, so she and the Commander manage to swiftly destroy the Psychic Beacon and free the officials under control of Yuri. Unexpectedly, the Soviets respond to this resistance by completely obliterating Chicago with a nuclear warhead.
 
@@ -75,8 +76,8 @@ In the Soviet story, the player again takes control of a soldier known only as C
 
 After capturing these cities, America gains the allies France and Germany. They send soldiers over into Russia, but leave their homeland defenseless. Taking advantage of this, a strike against Paris is ordered. Along with many other victories in Europe, the Americans are left without allies.
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/soviet_image.jpg" width="200" height="180" align= "left">
-
+![soviet](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/soviet_image.jpg)
+_Soviet faction simbol._
 While all of this is happening, Yuri is slowly taking control of Premier Romanov's mind. Because of this, Yuri is promoted to the Premier's top military adviser. General Vladimir sees what Yuri is doing and flees to Washington, D.C. to help the Americans. However, two strike teams manage to recapture Vladimir and the U.S. President Dugan.
 
 It is uncovered that the U.S. is developing the Weather Control Device in the Virgin Islands. A naval attack is ordered on the islands by Yuri, and the device is destroyed before it can be activated.
