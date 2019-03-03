@@ -116,6 +116,20 @@ for (int i = 0; i < MAX_NUMBER; ++i) {
   DoSomething();
 }
 ```
+### Pointer and Reference
+There should be no spaces after * or &. Also, they can go either next to the type or the name of the variable, as always, be consistent in the same file.
+```
+// Good examples
+int *i;
+int &i;
+
+int * i;
+int & i;
+
+// Bad examples
+int * i;
+int & i;
+```
 
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
