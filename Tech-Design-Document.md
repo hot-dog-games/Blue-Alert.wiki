@@ -48,8 +48,7 @@ DestroyAllHumans()
 ### Enumerators
 Enumerator names should start with a capital letter and have a capital letter for each new word. As for the enumerators they should be written like constants.
 ```
-enum EnemyType
-{
+enum EnemyType {
   SOLDIER = 0;
   TANK = 1;
 };
