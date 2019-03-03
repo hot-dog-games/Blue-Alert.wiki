@@ -41,7 +41,7 @@ The game features fully-acted cutscenes that are purposely in a B-movie cheesy s
 ![history](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/history_image.jpg)
 
 _Command and Conquer: Red alert 2 game cover._
-
+|-------------------|-------------------|
 | **Developer**     | Westwood Studios  |
 | **Publisher**     | Dustin Browder    |
 | **Composer**      | Frank Klepacki    |
