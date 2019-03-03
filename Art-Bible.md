@@ -36,7 +36,8 @@ Both, in the menu and in the title, we use typographies, similar to the original
 The Fonts used are:
  * Miedinger (title font)
  * C&C Red Alert [INET] (menu font) 
-![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg)
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpgwidth="670" height="401">
 
 Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
