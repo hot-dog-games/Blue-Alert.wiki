@@ -12,9 +12,9 @@ Besides, it will be a point of reference to know when and where each asset shoul
 
 - UI
 
-  * [Main Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#MainMenu)
-  * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#InGame)
-  * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#PauseMenu)
+  * [Main Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible#main-menu)
+  * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#in-game)
+  * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pause-menu)
 
 # Definition
 
