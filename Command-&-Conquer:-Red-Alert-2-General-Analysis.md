@@ -34,7 +34,7 @@ The tasks a player must perform to succeed at an RTS can be very demanding, and 
 
 ## History of the game
 
-![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candc_image.jpg)
+![historyimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/history_image.jpg)
 _Command and Conquer: Red alert 2 cover._
 
 Command & Conquer: Red Alert 2 is the follow-up to Command & Conquer: Red Alert. It was published by EA Games and developed by Westwood Studios on October 20, 2000. 
