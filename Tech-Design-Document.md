@@ -54,7 +54,22 @@ enum EnemyType
   TANK = 1;
 };
 ```
+## Formatting
+### Line Length
+Having a rule to set a maximum number of character in a column feels like too much.
+Of course, you should try to keep the lines at a reasonable length to make reading easier.
+```
+// Bad length, hard to read
+if (x && y && RandomFunction() && IS_READING && (length < TOO_MUCH && length > 0)) { 
+}
 
+// Good length, easier to read
+if (x && y && RandomFunction()
+    && IS_READING 
+    && (length < TOO_MUCH && length > 0)) { 
+}
+
+```
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
