@@ -37,11 +37,12 @@ The Fonts used are:
  * Miedinger (title font)
  * C&C Red Alert [INET] (menu font)
  
-
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg)
 
 Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
-We have used a palette of dark colors for most of trhe menu, so that the non-important things do not highlight and qe can focuse the atention of the player 
+We have used a palette of dark colors for most of the menu, so that the non-important things do not highlight and we can focuse the attention of the player wherever we want to.
+As you can see, the title,the television screen and the interactive buttons, have (yellow, gold, red) bright colors that make the player focus on them. 
+
   ## In Game
   ## Pause Menu
