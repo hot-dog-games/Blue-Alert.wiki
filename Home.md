@@ -5,24 +5,24 @@
 
 # Command and Conquer Our Version
 
-![gameimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/candcourgame_image.jpg)
+![gameimage](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/candcourgame_image.jpg)
 _Command and Conquer: Red Alert 2 promotional image._
 
 -Description and screenshot
 
 # HotDogGames
 
-![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home-and-Original-Game/logo_image.jpg)
+![logo](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/logo_image.jpg)
 _HotDogGames logo._
 
 ## About us
 
-![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/team_image.jpg)
+![teampic](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/team_image.jpg)
 _The HotDogGames team._
 
 ### Lead: Marc Guillén
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/marc_image.jpg" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/marc_image.jpg" width="250" height="250">
 
 * GitHub account: [Marcgs96](https://github.com/Marcgs96)
 ---
@@ -34,31 +34,31 @@ _The HotDogGames team._
 ---
 ### QA: Alexandru Cercel
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/drum_image.jpg" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/drum_image.jpg" width="250" height="250">
 
 * GitHub account: [AlexandruC5](https://github.com/AlexandruC5)
 ---
 ## Programmer: Axel Alavedra
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/axel_image.jpeg" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/axel_image.jpeg" width="250" height="250">
 
 * GitHub account: [AxelAlavedra](https://github.com/AxelAlavedra)
 ---
 ### Game Designer: Alejandro París
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/aleja_image.jpg" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/aleja_image.jpg" width="250" height="250">
 
 * GitHub account: [AlejandroParis](https://github.com/AlejandroParis)
 ---
 ### Artist: Laia Martínez
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/laia_image.png" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/laia_image.png" width="250" height="250">
 
 * GitHub account: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
 ---
 ### UI Programmer: Alex Morales
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/alex_image.jpg?raw=true" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_image.jpg?raw=true" width="250" height="250">
 
 * GitHub account: [AlexMG99](https://github.com/AlexMG99)
 ---
