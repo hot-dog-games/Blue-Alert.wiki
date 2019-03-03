@@ -12,7 +12,7 @@ _Command and Conquer: Red Alert 2 promotional image._
 
 # HotDogGames
 
-![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home and Original Game/logo_image.jpg)
+![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home-and-Original-Game/logo_image.jpg)
 _HotDogGames logo._
 
 ## About us
