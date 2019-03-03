@@ -43,5 +43,7 @@ Now that you have seen the concept art of the main menu, we can talk about the c
 
 We have used a palette of dark colors for most of the menu, so that the non-important things do not highlight, while the title, the television screen and the interactive buttons, have bright colors that make the player focus on them. 
 
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Change_Main_menu_screen_ConceptArt.jpg)
+
   ## In Game
   ## Pause Menu
