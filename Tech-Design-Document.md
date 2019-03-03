@@ -75,6 +75,10 @@ A blank line should be used to separate each section of the includes.
 
 #include "Entity.h"
 ```
+### Comment Style
+For comments both // or /* */ are fine, as long as the same syntax is used on the whole file.
+Be consistent, if you are editing someone else file, use the same comment syntax being used.
+
 # Branching Policy
 The branching method we will use on this project is the basic GitFlow method.
 * Master branch will always have a functional version of the game. No pushes will be done to this branch, and it will only pull from release branch when the release of that version is finished.
