@@ -41,8 +41,7 @@ The Fonts used are:
 
 Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
-We have used a palette of dark colors for most of the menu, so that the non-important things do not highlight and we can focuse the attention of the player wherever we want to.
-As you can see, the title,the television screen and the interactive buttons, have (yellow, gold, red) bright colors that make the player focus on them. 
+We have used a palette of dark colors for most of the menu, so that the non-important things do not highlight, while the title, the television screen and the interactive buttons, have bright colors that make the player focus on them. 
 
   ## In Game
   ## Pause Menu
