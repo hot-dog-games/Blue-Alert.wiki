@@ -42,8 +42,6 @@ The game features fully-acted cutscenes that are purposely in a B-movie cheesy s
 
 _Command and Conquer: Red alert 2 game cover._
 
-| **Command & Conquer: Red alert 2** |  |
-| ------------- |-------------   |
 | **Developer**     | Westwood Studios  |
 | **Publisher**     | Dustin Browder    |
 | **Composer**      | Frank Klepacki    |
