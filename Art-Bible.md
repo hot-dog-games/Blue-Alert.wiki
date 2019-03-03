@@ -71,6 +71,6 @@ This distribution allows the player to focus his/her attention on the game scree
 In the UI there are many sections. Starting from above we find the score achieved by the player. Then we have in a square, the minimap. Moving on, we found 6 boxes where the player will place his/her tropes, and next to it, in a long bar we  have the stamina of the player.
 To finish, we find the abilities of the unit that the player has selected and the button to open the pause menu.
 
-The color palette used in the In Game UI is very similar to the main menu's, so that the UI's of the game follow the same aesthetic
+The color palette used in the In Game UI is very similar to the main menu's, so that the UI's of the game follow the same aesthetic. It should be noted that we have chosen the color blue for the stamina, since in most games is represented with this color. We thought that it would be easier for the player to recognize that it is stamina.
 
   ## Pause Menu
