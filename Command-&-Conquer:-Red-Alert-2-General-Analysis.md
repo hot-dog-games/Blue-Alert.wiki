@@ -30,7 +30,7 @@ The tasks a player must perform to succeed at an RTS can be very demanding, and 
 
 
 # Command & Conquer: Red Alert 2
-![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candc_image.jpg)
+![gamecoverimage](https://github.com/hot-dog-games/Project2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candc_image.jpg)
 
 ## History of the game
 
