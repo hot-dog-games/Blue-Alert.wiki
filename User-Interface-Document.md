@@ -14,11 +14,20 @@ The Main Menu is divided into four different sections:
 * __Credits:__ About us and the license used.
 * __Exit Game:__ You can close the game and return to the desktop.
 
+The Main Menu screen is a television, as in the original game. At the left part will be distributed the buttons. When the player clicks the "Play" button, two options appears on the television screen : "New game" or "Continue". If the player clicks the "Options" button, the settings of the game are shown in the TV screen. The credits are shown on the TV screen when the "Credits" button is pressed. The "Exit" button opens a panel where the player has to confirm if he/she wants to leave the game.
+
+This is the concept art of the main menu:
+<img src="https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/UI/Main%20Menu%20Concept%20Art.jpg?raw=true">
+
+When the mouse is placed over the button, the text color changes to yellow. If the button is pressed, the television screen changes to a grey noise screen. Afterwards, the option selected appears in the screen.
+
 The next image represents the Main Menu flow diagram:
-![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/UI/Flow%20Diagram%20Main%20Menu.png?raw=true)
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/UI/Flow%20Diagram%20Main%20Menu.png?raw=true" width="666" height="310">
 
 ## Pause Menu
 The next image represents the Pause Menu flow diagram:
-![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/UI/Pause%20Menu%20UI.png?raw=true)
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/UI/Flow%20Diagram%20Pause%20Menu%20UI.png?raw=true" width="666" height="463">
+
 ## In Game
 ## End Game Screen
