@@ -35,15 +35,19 @@ All the players that have played the original C&C: Red Alert 2, will notice that
 Both, in the menu and in the title, we use typographies, similar to the original ones since they give the energy & impact that had the original game.
 The Fonts used are:
  * Miedinger (title font)
- * C&C Red Alert [INET] (menu font)
- 
+ * C&C Red Alert [INET] (menu font) 
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg)
 
 Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
 We have used a palette of dark colors for most of the menu, so that the non-important things do not highlight, while the title, the television screen and the interactive buttons, have bright colors that make the player focus on them. 
 
-![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Change_Main_menu_screen_ConceptArt.jpg)
+
+Below you can find the concept art of the "change menu screen" animation. 
+
+As a new implementantion, we wanted to improve the menu in some ways, so one of them is, that every time that you change to options screen or come back to the main menu, you will see the television screen changing while the animation the played.
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Change_Main_menu_screen_ConceptArt.jpg" width="670" height="401">
+
 
   ## In Game
   ## Pause Menu
