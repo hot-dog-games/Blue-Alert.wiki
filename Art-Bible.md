@@ -52,10 +52,23 @@ As a new implementantion, we wanted to improve the menu in some ways, so one of 
 After clicking on the Options button, a new menu appears with new interactions for te player. 
 With this menu we wanted to give the player enough options to make his/her gaming experience as optimal as possible.
 
+MENU OPTIONS
 
 As you can see, with yellow letter we have the titles of each group of settings that the player can decide to change.
 To highlight the letters we have placed a black background with little opacity, so they are easy to read.
 
 
   ## In Game
+After talking about the main menu, we can move on to talk about the UI implemented on the "In Game" of our C&C.
+ 
+As you can see in the concept art below, the distribution of the UI is very similar to the original.
+The screen is divided into two parts. The first and largest, is the game screen. While the second, and the most important right now, is the UI in game, located on the right side of the screen.
+
+This distribution allows the player to focus his/her attention on the game screen, while the UI stands out enough so that the player doesn't forget about it.
+
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/In_Game_UI_Menu_Explanation.jpg?raw=true)
+
+In the UI there are many sections. Starting from above we find the score achieved by the player. Then we have in a box, the minimap. Moving on, we found 6 boxes where the player will place his/her tropes, and next to it, in a long bar we  have the stamina of the player.
+To finish, we find the abilities of the unit that the player has selected and the button to open the pause menu.
+
   ## Pause Menu
