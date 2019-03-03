@@ -52,10 +52,11 @@ As a new implementantion, we wanted to improve the menu in some ways, so one of 
 After clicking on the Options button, a new menu appears with new interactions for te player. 
 With this menu we wanted to give the player enough options to make his/her gaming experience as optimal as possible.
 
-MENU OPTIONS
-
 As you can see, with yellow letter we have the titles of each group of settings that the player can decide to change.
 To highlight the letters we have placed a black background with little opacity, so they are easy to read.
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Options%20Main%20Menu.jpg?raw=true" width="670" height="401">
+
 
 
   ## In Game
@@ -74,3 +75,4 @@ To finish, we find the abilities of the unit that the player has selected and th
 The color palette used in the In Game UI is very similar to the main menu's, so that the UI's of the game follow the same aesthetic. It should be noted that we have chosen the color blue for the stamina, since in most games is represented with this color. We thought that it would be easier for the player to recognize that it is stamina.
 
   ## Pause Menu
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/In_Game_UI_Pause_%20Menu_Explanation.jpg?raw=true)
