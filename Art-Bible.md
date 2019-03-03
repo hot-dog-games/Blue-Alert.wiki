@@ -27,6 +27,10 @@ Besides, it will be a point of reference to know when and where each asset shoul
 Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI system, but applying a few changes to adapt it to our new game.
 
   ## Main Menu
+First of all we are going to explain our main menu.
+As you can see in our concept art (below), we have preserved the structure of the original command and conquer. Red Alert 2 
+
+
 
   ## In Game
   ## Pause Menu
