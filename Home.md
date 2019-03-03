@@ -5,19 +5,19 @@
 
 # Command and Conquer Our Version
 
-![gameimage](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/candcourgame_image.jpg)
+![gameimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candcourgame_image.jpg?raw=true)
 _Command and Conquer: Red Alert 2 promotional image._
 
 -Description and screenshot
 
 # HotDogGames
 
-![logo](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/logo_image.jpg)
+![logo](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/logo_image.jpg?raw=true)
 _HotDogGames logo._
 
 ## About us
 
-![teampic](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Images/Home_and_Original_Game/team_image.jpg)
+![teampic](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/team_image.jpg?raw=true)
 _The HotDogGames team._
 
 ### Lead: Marc Guillén
