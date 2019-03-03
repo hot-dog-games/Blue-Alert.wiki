@@ -39,9 +39,10 @@ Command & Conquer: Red Alert 2 is the follow-up to Command & Conquer: Red Alert.
 The game features fully-acted cutscenes that are purposely in a B-movie cheesy style. The game had an expansion pack, Command & Conquer: Yuri's Revenge, along with a sequel, Command & Conquer: Red Alert 3. Red Alert 2 is also included in Command & Conquer: The First Decade. The storyline is an alternate history in which Albert Einstein goes back in time and erases Adolf Hitler from existence, causing a new uprising in power; the Soviets.
 
 ![history](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/history_image.jpg)
-
 _Command and Conquer: Red alert 2 game cover._
---- | --- 
+
+| Command | Description |
+| --- | --- |
 | **Developer**     | Westwood Studios  |
 | **Publisher**     | Dustin Browder    |
 | **Composer**      | Frank Klepacki    |
