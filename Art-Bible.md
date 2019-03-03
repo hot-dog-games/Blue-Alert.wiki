@@ -28,8 +28,11 @@ Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI s
 
   ## Main Menu
 First of all we are going to explain our main menu.
-As you can see in our concept art (below), we have preserved the structure of the original command and conquer. Red Alert 2 
+As you can see in our concept art (below), we have preserved the structure of the original C&C. On the left in front of the television screen we have set the title, while the interactive menu buttons are on the right side.
 
+All the players that have played the original C&C: Red Alert 2, will notice that in the main menu, as I said, we have a television insted of a radar screen.
+
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg)
 
 
   ## In Game
