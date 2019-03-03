@@ -77,6 +77,8 @@ In the Soviet story, the player again takes control of a soldier known only as C
 
 After capturing these cities, America gains the allies France and Germany. They send soldiers over into Russia, but leave their homeland defenseless. Taking advantage of this, a strike against Paris is ordered. Along with many other victories in Europe, the Americans are left without allies.
 
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/soviet_image.jpg" align= "left">
+
 While all of this is happening, Yuri is slowly taking control of Premier Romanov's mind. Because of this, Yuri is promoted to the Premier's top military adviser. General Vladimir sees what Yuri is doing and flees to Washington, D.C. to help the Americans. However, two strike teams manage to recapture Vladimir and the U.S. President Dugan.
 
 It is uncovered that the U.S. is developing the Weather Control Device in the Virgin Islands. A naval attack is ordered on the islands by Yuri, and the device is destroyed before it can be activated.
