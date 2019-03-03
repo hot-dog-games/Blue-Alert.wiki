@@ -20,7 +20,7 @@
 # UML
 # Code Style Guide
 ## Naming
-As a general rule, names should descriptive, a coder should be able to read your variable name and understand what is it about.<br/>
+As a general rule, names should descriptive, a everyone should be able to read your variable name and understand what is it about.<br/>
 Try to avoid big abbreviations, as they usually make it hard to understand and a coder loses time trying to decipher the meaning behind it. If using an abbreviation, it should be a well known one.
 ```
 int life;    // Good name, no abbreviation
