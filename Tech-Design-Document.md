@@ -69,7 +69,41 @@ if (x && y && RandomFunction()
     && IS_READING 
     && (length < TOO_MUCH && length > 0)) { 
 }
+```
+### Conditionals
+No spaces inside parentheses. Space between statement and condition, and space between end parentheses of condition and brace.
+```
+// Good format
+if (condition) {
+  ...
+}
 
+// Everything bad with this one
+if( condition ){
+  ...
+}
+```
+The if and else should be in separate lines. 
+```
+if (condition) {
+  ...
+} else if (other_condition) {
+  ...
+} else {
+  ...
+}
+```
+
+Braces are not needed if there's only one line inside. Code line should be always separate line from conditional to ease debugging.
+```
+// Good
+if (condition) 
+  MyFunction();
+
+// OK
+if (condition) {
+  MyFunctiion();
+}
 ```
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
