@@ -52,6 +52,8 @@ _Command and Conquer: Red alert 2 game cover._
 | **Platform**      | Microsoft Windows |
 | **Release date**  | 23-10-2000 in NA / 27-10-200 in EU |
 | **Genre**         | Real-Time-Strategy |
+_Command and Conquer: Red alert 2 general information._
+
 
 ## Plot and narrative
 
