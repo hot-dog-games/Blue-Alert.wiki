@@ -32,8 +32,16 @@ As you can see in our concept art (below), we have preserved the structure of th
 
 All the players that have played the original C&C: Red Alert 2, will notice that in the main menu, as I said, we have a television insted of a radar screen.
 
+Both, in the menu and in the title, we use typographies, similar to the original ones since they give the energy & impact that had the original game.
+The Fonts used are:
+ * Miedinger (title font)
+ * C&C Red Alert [INET] (menu font)
+ 
+
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg)
 
+Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
+We have used a palette of dark colors for most of trhe menu, so that the non-important things do not highlight and qe can focuse the atention of the player 
   ## In Game
   ## Pause Menu
