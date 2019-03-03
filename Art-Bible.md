@@ -68,7 +68,9 @@ This distribution allows the player to focus his/her attention on the game scree
 
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/In_Game_UI_Menu_Explanation.jpg?raw=true)
 
-In the UI there are many sections. Starting from above we find the score achieved by the player. Then we have in a box, the minimap. Moving on, we found 6 boxes where the player will place his/her tropes, and next to it, in a long bar we  have the stamina of the player.
+In the UI there are many sections. Starting from above we find the score achieved by the player. Then we have in a square, the minimap. Moving on, we found 6 boxes where the player will place his/her tropes, and next to it, in a long bar we  have the stamina of the player.
 To finish, we find the abilities of the unit that the player has selected and the button to open the pause menu.
+
+The color palette used in the In Game UI is very similar to the main menu's, so that the UI's of the game follow the same aesthetic
 
   ## Pause Menu
