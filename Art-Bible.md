@@ -36,7 +36,7 @@ Both, in the menu and in the title, we use typographies, similar to the original
 The Fonts used are:
  * Miedinger (title font)
  * C&C Red Alert [INET] (menu font) 
-![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main_menu_concept_art.jpg?raw=true)
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Main%20Menu%20explanation.jpg?raw=true)
 
 Now that you have seen the concept art of the main menu, we can talk about the colors, and how we have used them.
 
@@ -46,7 +46,8 @@ We have used a palette of dark colors for most of the menu, so that the non-impo
 Below you can find the concept art of the "change menu screen" animation. 
 
 As a new implementantion, we wanted to improve the menu in some ways, so one of them is, that every time that you change to options screen or come back to the main menu, you will see the television screen changing while the animation the played.
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Change_Main_menu_screen_ConceptArt.jpg" width="670" height="401">
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Screen%20change%20UI.jpg?raw=true" width="670" height="401">
 
 After clicking on the Options button, a new menu appears with new interactions for te player. 
 With this menu we wanted to give the player enough options to make his/her gaming experience as optimal as possible.
