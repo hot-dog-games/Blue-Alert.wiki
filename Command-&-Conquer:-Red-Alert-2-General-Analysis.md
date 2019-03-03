@@ -38,6 +38,7 @@ The tasks a player must perform to succeed at an RTS can be very demanding, and 
 Command & Conquer: Red Alert 2 is the follow-up to Command & Conquer: Red Alert. It was published by EA Games and developed by Westwood Studios on October 20, 2000. The game features fully-acted cutscenes that are purposely in a B-movie cheesy style. The game had an expansion pack, Command & Conquer: Yuri's Revenge, along with a sequel, Command & Conquer: Red Alert 3. Red Alert 2 is also included in Command & Conquer: The First Decade. The storyline is an alternate history in which Albert Einstein goes back in time and erases Adolf Hitler from existence, causing a new uprising in power; the 
 Soviets.
 
+---
 
 | **Command & Conquer: Red alert 2** |  |
 | ------------- |-------------   |
