@@ -19,7 +19,7 @@
 Most of the music and sounds that we will use in our game will be from the original Command & Conquere: Red Alert 2.
 As this game has no economic purpose, but educational, all audio rights are reserverd to Frank Klepacki and Westwood Studios (the actual game developer).
 
-We have choosen to maintain the same soundtrack because it has the power to keep the player immersed on the battel and it fits perfectly on the game we want to create.
+We have choosen to maintain the same soundtrack because it has the power to keep the player immersed on the battel and it fits perfectly with the game we want to create.
 
 
 ### Music
@@ -29,8 +29,6 @@ We have choosen to maintain the same soundtrack because it has the power to keep
    
    We have distributed them, so each part of the gameplay has a music that maches with it.
 
- * Feeling: 
-
  * Implementation: As a principal layer, we will always have the music palying, on top of it, will be applied the 
    character's (enemies and friendly units) sounds along with the UI's. 
 
@@ -38,7 +36,7 @@ We have choosen to maintain the same soundtrack because it has the power to keep
 
 ### Animations
 
- * Allied & enemy units: All the units will hav e
+ * Allied & enemy units: All the units will have their own sounds.
  
  
 
@@ -46,6 +44,11 @@ We have choosen to maintain the same soundtrack because it has the power to keep
 
 
 # Implementation
+As we will use the same soundtrack as the original of the game
+  * Main Menu
+  * Level 1
+  * Level 2
+
 
 # Samples
 
@@ -55,6 +58,12 @@ We have choosen to maintain the same soundtrack because it has the power to keep
 
 
 ### Units
+  
+
+   * Unit one
+   * Unit two
+   * Unit three
+   * Unit four
 
 ### Animations
 
