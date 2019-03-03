@@ -39,6 +39,13 @@ Constant variables should be named with uppercase and underscore between words.
 ```
 const int MAX_SPEED = 5;    // Good.
 ```
+### Functions
+Functions should start with a capital letter and have a capital letter for each new word.
+```
+SpawnEntity()
+DestroyAllHumans()
+```
+
 
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
