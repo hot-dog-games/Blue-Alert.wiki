@@ -58,7 +58,7 @@ _The HotDogGames team._
 ---
 ### UI Programmer: Alex Morales
 
-<img src= "" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/alex_image.jpg?raw=true" width="250" height="250">
 
 * GitHub account: [AlexMG99](https://github.com/AlexMG99)
 ---
