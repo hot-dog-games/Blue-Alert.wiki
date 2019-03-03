@@ -105,6 +105,18 @@ if (condition) {
   MyFunctiion();
 }
 ```
+### Loops and Switch
+Braces for switch statements are optional, but as always, be consistent in the same file.<br/>
+Braces are optional for single-statement loops.
+```
+for (int i = 0; i < MAX_NUMBER; ++i)
+  DoSomething();
+
+for (int i = 0; i < MAX_NUMBER; ++i) {
+  DoSomething();
+}
+```
+
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
