@@ -45,7 +45,15 @@ Functions should start with a capital letter and have a capital letter for each 
 SpawnEntity()
 DestroyAllHumans()
 ```
-
+### Enumerators
+Enumerator names should start with a capital letter and have a capital letter for each new word. As for the enumerators they should be written like constants.
+```
+enum EnemyType
+{
+  SOLDIER = 0;
+  TANK = 1;
+};
+```
 
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
