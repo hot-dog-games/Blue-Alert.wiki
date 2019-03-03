@@ -24,7 +24,9 @@ Besides, it will be a point of reference to know when and where each asset shoul
   ## Scenarios
 
 # UI
+Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI system, but applying a few changes to adapt it to our new game.
 
   ## Main Menu
+
   ## In Game
   ## Pause Menu
