@@ -44,7 +44,7 @@ The game features fully-acted cutscenes that are purposely in a B-movie cheesy s
 Soviets.
   
 ---
-_Command and Conquer: Red alert 2 in-game image._
+_Command and Conquer: Red alert 2 cover._
 
 | **Command & Conquer: Red alert 2** |  |
 | ------------- |-------------   |
