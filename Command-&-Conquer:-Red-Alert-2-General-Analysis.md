@@ -26,7 +26,9 @@ In an RTS, the participants position and maneuver units and structures under the
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/rts_image.jpg" width="350" height="200" align="left">
 
 
-The tasks a player must perform to succeed at an RTS can be very demanding, and complex user interfaces have evolved to cope with the challenge. Some features have been borrowed from desktop environments; for example, the technique of "clicking and dragging" to select all units under a given area. Though some game genres share conceptual and gameplay similarities with the RTS template, recognized genres are generally not subsumed as RTS games. For instance, city-building games, construction and management simulations, and games of the real-time tactics variety are generally not considered to be "real-time strategy"
+The tasks a player must perform to succeed at an RTS can be very demanding, and complex user interfaces have evolved to cope with the challenge. Some features have been borrowed from desktop environments; for example, the technique of "clicking and dragging" to select all units under a given area. 
+
+Though some game genres share conceptual and gameplay similarities with the RTS template, recognized genres are generally not subsumed as RTS games. For instance, city-building games, construction and management simulations, and games of the real-time tactics variety are generally not considered to be "real-time strategy"
 
 # Command & Conquer: Red Alert 2
 ![gamecoverimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candc_image.jpg)
