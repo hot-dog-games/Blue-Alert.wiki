@@ -48,6 +48,13 @@ Below you can find the concept art of the "change menu screen" animation.
 As a new implementantion, we wanted to improve the menu in some ways, so one of them is, that every time that you change to options screen or come back to the main menu, you will see the television screen changing while the animation the played.
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/Change_Main_menu_screen_ConceptArt.jpg" width="670" height="401">
 
+After clicking on the Options button, a new menu appears with new interactions for te player. 
+With this menu we wanted to give the player enough options to make his/her gaming experience as optimal as possible.
+
+
+As you can see, with yellow letter we have the titles of each group of settings that the player can decide to change.
+To highlight the letters we have placed a black background with little opacity, so they are easy to read.
+
 
   ## In Game
   ## Pause Menu
