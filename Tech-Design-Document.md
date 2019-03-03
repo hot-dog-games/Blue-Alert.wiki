@@ -57,7 +57,7 @@ enum EnemyType
 ## Formatting
 ### Line Length
 Having a rule to set a maximum number of character in a column feels like too much.
-Of course, you should try to keep the lines at a reasonable length to make reading easier.
+Of course, you should try to keep the lines at a reasonable length to make reading easier.<br/>
 This is really important on function parameters, if it has a large number of them, a new line should be used.
 ```
 // Bad length, hard to read
