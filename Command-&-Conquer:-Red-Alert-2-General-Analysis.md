@@ -105,7 +105,7 @@ Eva Lee is the American adviser who mans most of the intelligence equipment, and
 
 * **Special Agent Tanya Adams**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_image.jpg" width="150" height="125" align="left">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_adams_image.jpg" width="150" height="125" align="left">
 
 Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wührer. Tanya is a straightforward, disrespectful, but incredibly skilled person. She appears in many of the Allied missions, sometimes during mission cutscenes, but often as a special unit. Despite her original disrespect for leaders (such as Ben Carville, the Commander, and the President), as the game goes on she gradually begins to respect these people more and more. At the end, she even begins to take a romantic interest in the player.
 
@@ -115,19 +115,29 @@ Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wüh
 
 Albert Einstein is the cause of many of the events in Red Alert 2, and its predecessors. In Command & Conquer: Red Alert, he found a way to go back in time and erased Adolf Hitler from existance. In Red Alert 2, he has develoepd many new technologies, such as Prism technology (which utilizes light power to an extent that it can destroy units and buildings), Chronosphere (a teleportation device), a Weather Control Device, and Mirage Tanks (which can appear to be trees to the opponent).
 
-### Premier Alexander Romanov
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_einstein_image.jpg" width="150" height="125" align="left">
+
+* **Premier Alexander Romanov**
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alexander_romanov_image.jpg" width="150" height="125" align="left">
 
 Alexander Romanov is the Premier of the Soviet Union, the leader after the death of Joseph Stalin in Red Alert. Romanov is rather insane, but some of this eccentricity is due to his adviser being Yuri. Romanov has a small turtle named Sam, after Uncle Sam of the United States. Although he is portrayed as ruthless, Romanov is more of a comic relief character. In the Soviet campaign, Yuri gradually takes control of Romanov by slowly deteriorating his mental state. Alexander Romanov is played by Nicholas Worth.
 
 ### General Vladimir
 
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.jpg" width="150" height="125" align="left">
+
 General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
 
 ### Lieutenant Zofia
 
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/zofia_image.jpg" width="150" height="125" align="left">
+
 Zofia is the Russian intelligence adviser. She is technically the Soviet counterpart of Lieutenant Eva Lee. She differs from Eva in that she does not play a large role other than a military adviser. She is loyal and acclaimed in the Soviet Union; she especially displays this loyalty towards the player and Romanov. She is played by Aleksandra Kaniak.
 
 ### Yuri
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/yuri_image.jpg" width="150" height="125" align="left">
 
 Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Romanov, as he is much more evil and intelligent. He is capable of mind-control, making him incredibly dangerous. He displays this skill quite a lot throughout the single player campaign (and is available as a unit for the Soviet faction). He is one of the most serious characters in an otherwise comical game. Yuri is played by Udo Kier.
 
