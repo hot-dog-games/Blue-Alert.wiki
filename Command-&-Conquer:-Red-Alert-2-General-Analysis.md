@@ -86,55 +86,55 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 * **President Michael Dugan** 
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan_image.jpg" width="150" height="125" align="left">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan_image.jpg" width="150" height="135" align="left">
 
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
 
 * **Major General Ben Carville**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/ben_carville_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/ben_carville_image.jpg" width="150" height="135" align="left"/>
 
 Ben Carville is a Major General in the U.S. Army. He was born and raised in Texas, as evidenced by his thick accent. He is a veteran from previous wars, including one with the Soviets (he was in the game Red Alert: Retaliation). In Red Alert 2 he is killed by the suicide bombing of a Crazy Ivan, but later in Yuri's Revenge is revived (due to a time travel twist). Barry Corbin plays Ben Carville.
 
 * **Lieutenant Eva Lee**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/eva_lee_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/eva_lee_image.jpg" width="150" height="135" align="left"/>
 
 Eva Lee is the American adviser who mans most of the intelligence equipment, and briefs the player before most missions. During missions, she provides assistance, tips, and sometimes arranges for things to happen (units showing up, bases knowing about the Commander's arrival, etc). Despite the fact that she is merely an intelligence adviser, she is one of the most prominent characters in the game (she even shows a romantic interest in the player at the end of the Allied campaign). She is played by Athena Massey.
 
 * **Special Agent Tanya Adams**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_adams_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_adams_image.jpg" width="150" height="135" align="left"/>
 
 Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wührer. Tanya is a straightforward, disrespectful, but incredibly skilled person. She appears in many of the Allied missions, sometimes during mission cutscenes, but often as a special unit. Despite her original disrespect for leaders (such as Ben Carville, the Commander, and the President), as the game goes on she gradually begins to respect these people more and more. At the end, she even begins to take a romantic interest in the player.
 
 * **Professor Albert Einstein**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_einstein_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_einstein_image.jpg" width="150" height="135" align="left"/>
 
 Albert Einstein is the cause of many of the events in Red Alert 2, and its predecessors. In Command & Conquer: Red Alert, he found a way to go back in time and erased Adolf Hitler from existance. In Red Alert 2, he has develoepd many new technologies, such as Prism technology (which utilizes light power to an extent that it can destroy units and buildings), Chronosphere (a teleportation device), a Weather Control Device, and Mirage Tanks (which can appear to be trees to the opponent).
 
 * **Premier Alexander Romanov**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_romanov_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_romanov_image.jpg" width="150" height="135" align="left"/>
 
 Alexander Romanov is the Premier of the Soviet Union, the leader after the death of Joseph Stalin in Red Alert. Romanov is rather insane, but some of this eccentricity is due to his adviser being Yuri. Romanov has a small turtle named Sam, after Uncle Sam of the United States. Although he is portrayed as ruthless, Romanov is more of a comic relief character. In the Soviet campaign, Yuri gradually takes control of Romanov by slowly deteriorating his mental state. Alexander Romanov is played by Nicholas Worth.
 
 * **General Vladimir**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.png" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.png" width="150" height="135" align="left"/>
 
 General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
 
 * **Lieutenant Zofia**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/zofia_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/zofia_image.jpg" width="150" height="135" align="left"/>
 
 Zofia is the Russian intelligence adviser. She is technically the Soviet counterpart of Lieutenant Eva Lee. She differs from Eva in that she does not play a large role other than a military adviser. She is loyal and acclaimed in the Soviet Union; she especially displays this loyalty towards the player and Romanov. She is played by Aleksandra Kaniak.
 
 * **Yuri**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/yuri_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/yuri_image.jpg" width="150" height="135" align="left"/>
 
 Yuri is the adviser of Alexander Romanov. He is more of an antagonist than Romanov, as he is much more evil and intelligent. He is capable of mind-control, making him incredibly dangerous. He displays this skill quite a lot throughout the single player campaign (and is available as a unit for the Soviet faction). He is one of the most serious characters in an otherwise comical game. Yuri is played by Udo Kier.
 
