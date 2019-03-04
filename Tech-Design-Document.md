@@ -34,6 +34,9 @@ This next content is a set of rules and recommendations that everyone in this pr
   * Functions
   * Classes
 * Nose como llamarle
+  * Define guard
+  * Includes
+  * Comments
 ## Naming
 As a general rule, names should descriptive, a everyone should be able to read your variable name and understand what is it about.<br/>
 Try to avoid big abbreviations, as they usually make it hard to understand and a coder loses time trying to decipher the meaning behind it. If using an abbreviation, it should be a well known one.
