@@ -6,6 +6,7 @@
 * [Branching Policy](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#branching-policy)
 * [Version List](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#version-list)
 * [External Libraries](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#external-libraries)
+* [External Software](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#external-software)
 * [Target Hardware](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#target-hardware)
 * [Performance budgets](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#performance-budgets)
 * [Build Delivery Method](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#build-delivery-method)
@@ -278,6 +279,11 @@ Also, if a bug is found on a release thats already in master, we will branch a h
 ### 0.8
 ### 0.9
 ### 1.0
+# External Software
+The external software used for the development of this project will be the next one:
+* Visual Studio 2017
+* Tiled
+* Adobe Photoshop
 # External Libraries
 For external libraries we will use the following:
 * SDL
