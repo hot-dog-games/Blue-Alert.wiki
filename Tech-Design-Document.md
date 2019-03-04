@@ -283,7 +283,13 @@ For external libraries we will use the following:
 * STL
 * pugixml
 * Brofiler
-
 # Target Hardware
+| **Hardware**        | **Requirements**                       |
+| ------------------- | -------------------------------------- |
+| **CPU**             | Intel Core i7-2720QM @ 2.2GHz (8 CPUs) |
+| **GPU**             | nVidia 4200M                           |
+| **RAM**             | 8192 MB                                |
+| **Free disk space** | 200 MB                                 |
+| **OS**              | Windows 10 Enterprise                  |
 # Performance budgets
 # Build Delivery Method
