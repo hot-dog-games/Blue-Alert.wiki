@@ -90,7 +90,6 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
 
-
 * **Major General Ben Carville**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/ben_carville_image.jpg" width="150" height="125" align="left"/>
@@ -123,7 +122,7 @@ Alexander Romanov is the Premier of the Soviet Union, the leader after the death
 
 * **General Vladimir**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.jpg" width="150" height="125" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.png" width="150" height="125" align="left"/>
 
 General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
 
