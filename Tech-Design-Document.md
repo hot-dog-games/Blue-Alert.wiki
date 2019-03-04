@@ -19,6 +19,7 @@
 
 # UML
 The organization of classes for this project is the next one. As always, this is an approximate start and it should change during the development of the project.
+
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/TDD/UML.png)
 # Code Style Guide
 This next content is a set of rules and recommendations that everyone in this project should read and follow to ensure consistency with the code and good readability over the project.
