@@ -219,7 +219,7 @@ Age of Empires is a marvelous MMO-RTS video game developed by Ensemble Studios a
 
 ### Halo Wars
 
-![halowars](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/halo_wars_image.jpg)
+![halowars](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/halo_Wars_image.jpg)
 
 _Halo Wars in-game image._
 
