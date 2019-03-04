@@ -19,6 +19,21 @@
 
 # UML
 # Code Style Guide
+This next content is a set of rules and recommendations that everyone in this project should read and follow to ensure consistency with the code and good readability over the project.
+## Content
+* Naming
+  * Variables
+  * Constants
+  * Functions
+  * Enumerators
+* Formatting
+  * Line Length
+  * Conditionals
+  * Loop and Switch
+  * Pointers and Reference
+  * Functions
+  * Classes
+* Nose como llamarle
 ## Naming
 As a general rule, names should descriptive, a everyone should be able to read your variable name and understand what is it about.<br/>
 Try to avoid big abbreviations, as they usually make it hard to understand and a coder loses time trying to decipher the meaning behind it. If using an abbreviation, it should be a well known one.
