@@ -129,7 +129,7 @@ int & i;
 int * i;
 int & i;
 ```
-### Function parameters
+### Functions
 If the parameters of a function have long names, it has a large amount of them or the function name is quite long, the parameters should be split in different lines to ensure good readability.
 ```
 // Bad, hard to read
