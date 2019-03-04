@@ -117,23 +117,23 @@ Albert Einstein is the cause of many of the events in Red Alert 2, and its prede
 
 * **Premier Alexander Romanov**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alexander_romanov_image.jpg" width="150" height="125" align="left">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_romanov_image.jpg" width="150" height="125" align="left">
 
 Alexander Romanov is the Premier of the Soviet Union, the leader after the death of Joseph Stalin in Red Alert. Romanov is rather insane, but some of this eccentricity is due to his adviser being Yuri. Romanov has a small turtle named Sam, after Uncle Sam of the United States. Although he is portrayed as ruthless, Romanov is more of a comic relief character. In the Soviet campaign, Yuri gradually takes control of Romanov by slowly deteriorating his mental state. Alexander Romanov is played by Nicholas Worth.
 
-### General Vladimir
+* **General Vladimir**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/vlad_image.jpg" width="150" height="125" align="left">
 
 General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
 
-### Lieutenant Zofia
+* **Lieutenant Zofia**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/zofia_image.jpg" width="150" height="125" align="left">
 
 Zofia is the Russian intelligence adviser. She is technically the Soviet counterpart of Lieutenant Eva Lee. She differs from Eva in that she does not play a large role other than a military adviser. She is loyal and acclaimed in the Soviet Union; she especially displays this loyalty towards the player and Romanov. She is played by Aleksandra Kaniak.
 
-### Yuri
+* **Yuri**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/yuri_image.jpg" width="150" height="125" align="left">
 
