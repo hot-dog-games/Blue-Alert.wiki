@@ -257,7 +257,7 @@ The branching method we will use on this project is the basic GitFlow method.
 
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/TDD/gitflow.png)
 
-We will try short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
+We will use short-lived feature branches, to prevent conflicts on merge due to the amount of changes the development branch can receive in the period of a week. If a feature for some reason has to live longer, it should at least rebase ever 3-4 days, to keep up with the changes on development.
 
 When a feature is finished, it will require a pull request to development, where the code will be reviewed to ensure code quality and functionality.
 
