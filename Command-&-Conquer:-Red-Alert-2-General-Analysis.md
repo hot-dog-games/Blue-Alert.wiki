@@ -87,7 +87,7 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 * **President Michael Dugan** 
 
-![Dugan](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/Dugan_image.jpg)
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan.jpg" width="250" height="250">
 _President Michael Dugan._
 
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
