@@ -4,26 +4,26 @@ Besides, it will be a point of reference to know when and where each asset shoul
 
 # Index
 
-- [Definition](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#definition)
+- [Art Style](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art-style)
 - [Art](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art)
 
   * [Units](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#units)
   * [Scenarios](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#scenarios)
 
-- UI
+- User Interface(https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#user-interface)
 
   * [Main Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible#main-menu)
   * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#in-game)
   * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pause-menu)
 
-# Definition
+# Art Style
 
 # Art
 
   ## Units
   ## Scenarios
 
-# UI
+# User Interface
 Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI system, but applying a few changes to adapt it to our new game.
 
   ## Main Menu
