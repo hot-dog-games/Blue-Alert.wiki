@@ -90,6 +90,7 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
 
+
 * **Major General Ben Carville**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/ben_carville_image.jpg" width="150" height="125" align="left">
@@ -102,11 +103,15 @@ Ben Carville is a Major General in the U.S. Army. He was born and raised in Texa
 
 Eva Lee is the American adviser who mans most of the intelligence equipment, and briefs the player before most missions. During missions, she provides assistance, tips, and sometimes arranges for things to happen (units showing up, bases knowing about the Commander's arrival, etc). Despite the fact that she is merely an intelligence adviser, she is one of the most prominent characters in the game (she even shows a romantic interest in the player at the end of the Allied campaign). She is played by Athena Massey.
 
-### Special Agent Tanya Adams
+* **Special Agent Tanya Adams**
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_image.jpg" width="150" height="125" align="left">
 
 Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wührer. Tanya is a straightforward, disrespectful, but incredibly skilled person. She appears in many of the Allied missions, sometimes during mission cutscenes, but often as a special unit. Despite her original disrespect for leaders (such as Ben Carville, the Commander, and the President), as the game goes on she gradually begins to respect these people more and more. At the end, she even begins to take a romantic interest in the player.
 
-### Professor Albert Einstein
+* **Professor Albert Einstein**
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_einstein_image.jpg" width="150" height="125" align="left">
 
 Albert Einstein is the cause of many of the events in Red Alert 2, and its predecessors. In Command & Conquer: Red Alert, he found a way to go back in time and erased Adolf Hitler from existance. In Red Alert 2, he has develoepd many new technologies, such as Prism technology (which utilizes light power to an extent that it can destroy units and buildings), Chronosphere (a teleportation device), a Weather Control Device, and Mirage Tanks (which can appear to be trees to the opponent).
 
