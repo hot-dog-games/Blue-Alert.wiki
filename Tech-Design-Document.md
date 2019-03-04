@@ -284,6 +284,7 @@ The external software used for the development of this project will be the next 
 * Visual Studio 2017
 * Tiled
 * Adobe Photoshop
+* Piskel
 # External Libraries
 For external libraries we will use the following:
 * SDL
