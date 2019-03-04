@@ -299,5 +299,8 @@ For external libraries we will use the following:
 | **RAM**             | 8192 MB                                |
 | **Free disk space** | 200 MB                                 |
 | **OS**              | Windows 10 Enterprise                  |
-# Performance budgets
+# Performance Budget
+The game will run at capped 60 frames per second.
 # Build Delivery Method
+AppVeyor will be used to create a new build for every new feature that is added to the development branch for testing purposes. When a release branch is created, it will also create new build for every new commit there.
+<br/>As for release, it will create a new one for each commit to master, as it's the branch where the releases will be.
