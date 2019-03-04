@@ -195,27 +195,43 @@ There is a multiplayer mode in the game: both LAN and online. Although nowadays 
 
 ### Rise of Nations
 
-
+![riseofnations](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/rise_of_nations_image.jpg)
+_Command and Conquer: Red alert 2 in-game image._
 
 Have you ever wondered what it would be like to manage a whole kingdom, a city or a territory and wage wars against the enemies to either conquer them or to loot their resources, survive and flourish an amazing and prosperous civilization? Well if you want to experience an amazing…
 
 ### Age of Mithology
 
+![ageofmithology](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/age_of_mithology_image.jpg)
+_Age of Mithology in-game image._
+
 Age of Mythology is a Myth-based MMO-RTS video game by Ensemble Studios. The game is basically a Spin-off from the Age of Empires Series and is based on Greek, Egyptian and Norse mythologies. With an Age of Empires inspired game-play and mechanics.
 
 ### Age of Empires
+
+![ageofempires](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/age_of_empires_image.jpg)
+_Age Of Empires in-game image._
 
 Age of Empires is a marvelous MMO-RTS video game developed by Ensemble Studios and distributed by Microsoft studios back in 1997. The Original game came with 7 sequels and 3 spin-offs. From its first release till date, the game titles are all historical real time strategies.
 
 ### Halo Wars
 
+![halowars](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/halo_wars_image.jpg)
+_Halo Wars in-game image._
+
 Halo Wars is a Single and Multiplayer Sci-Fi Real-time Strategy video game by Ensemble Studios. The game is set in a Sci-Fi environment of Halo Universe and takes the players to the futuristic world of 2525.
 
 ### Civilization
 
+![civilization](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/civilization_image.jpg)
+_Civilization in-game image._
+
 Civilization or also known as Sid Meier’s Civilization is a popular 4X Grand Strategy video game by MPS Labs. The objective of the game is to build a whole new Empire in the era of 4000 BC, expand the Empire, and slowly move from the Ancient Era to the Modern world.
 
 ### Empire Earth
+
+![empireearth](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/empire_earth_image.jpg)
+_Empire Earth in-game image._
 
 Empire Earth by Stainless Steel Studios is a Real-time Strategy (RTS) video game. It’s the first game in the series and allows the players to be part of the world, Collect Resources, Construct buildings, produce and look for the Citizens, raise massive legions of Army and invade enemy civilizations.
 
