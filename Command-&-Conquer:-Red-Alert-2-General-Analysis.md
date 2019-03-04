@@ -98,8 +98,6 @@ The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tri
 
 Ben Carville is a Major General in the U.S. Army. He was born and raised in Texas, as evidenced by his thick accent. He is a veteran from previous wars, including one with the Soviets (he was in the game Red Alert: Retaliation). In Red Alert 2 he is killed by the suicide bombing of a Crazy Ivan, but later in Yuri's Revenge is revived (due to a time travel twist). Barry Corbin plays Ben Carville.
 
-<br>
-
 * **Lieutenant Eva Lee**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/eva_lee_image.jpg" width="150" height="135" align="left"/>
