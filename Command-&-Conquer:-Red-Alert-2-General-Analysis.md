@@ -115,8 +115,6 @@ Tanya is a commando for the Americans in Red Alert 2. She is played by Kari Wüh
 
 Albert Einstein is the cause of many of the events in Red Alert 2, and its predecessors. In Command & Conquer: Red Alert, he found a way to go back in time and erased Adolf Hitler from existance. In Red Alert 2, he has develoepd many new technologies, such as Prism technology (which utilizes light power to an extent that it can destroy units and buildings), Chronosphere (a teleportation device), a Weather Control Device, and Mirage Tanks (which can appear to be trees to the opponent).
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_einstein_image.jpg" width="150" height="125" align="left">
-
 * **Premier Alexander Romanov**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alexander_romanov_image.jpg" width="150" height="125" align="left">
