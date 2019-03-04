@@ -55,20 +55,7 @@ enum EnemyType {
 ```
 ## Formatting
 ### Line Length
-Having a rule to set a maximum number of character in a column feels like too much.
-Of course, you should try to keep the lines at a reasonable length to make reading easier.<br/>
-This is really important on function parameters, if it has a large number of them, a new line should be used.
-```
-// Bad length, hard to read
-if (x && y && RandomFunction() && IS_READING && (length < TOO_MUCH && length > 0)) { 
-}
-
-// Good length, easier to read
-if (x && y && RandomFunction()
-    && IS_READING 
-    && (length < TOO_MUCH && length > 0)) { 
-}
-```
+The line length should be at a maximum of 110 columns, because of two reasons. A shorter line length, keeps the code more readable and this maximum of 110 columns ensures that a user can open two editors on the same screen, a practical use for the usual wide monitors.
 ### Conditionals
 No spaces inside parentheses. Space between statement and condition, and space between end parentheses of condition and brace.
 ```
@@ -105,6 +92,18 @@ if (condition) {
   MyFunctiion();
 }
 ```
+If the conditional has large amount of conditions or the condition names are very long, it should split the conditions in different lines to ensure good readability.
+```
+// Bad, hard to read
+if (x && y && RandomFunction() && IS_READING && (length < TOO_MUCH && length > 0)) { 
+}
+
+// Good, easier to read
+if (x && y && RandomFunction()
+    && IS_READING 
+    && (length < TOO_MUCH && length > 0)) { 
+}
+```
 ### Loops and Switch
 Braces for switch statements are optional, but as always, be consistent in the same file.<br/>
 Braces are optional for single-statement loops.
@@ -129,6 +128,20 @@ int & i;
 // Bad examples
 int * i;
 int & i;
+```
+### Function parameters
+If the parameters of a function have long names, it has a large amount of them or the function name is quite long, the parameters should be split in different lines to ensure good readability.
+```
+// Bad, hard to read
+void LongFunctionNameThatDoesSomething(int x, char c, int very_long_variable_name, int another_one) {
+  ...
+}
+
+// Good, easier to read
+void LongFunctionNameThatDoesSomething(int x, char c, 
+                                       int very_long_variable_name) {
+  ...
+}
 ```
 
 ## Seccion de nose donde poner estas cosas
