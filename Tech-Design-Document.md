@@ -38,7 +38,7 @@ This next content is a set of rules and recommendations that everyone in this pr
   * [Reference arguments](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#reference-arguments)
 * [Classes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#classes)
   * [Struct or Class](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#struct-or-class)
-* [Nose como llamarle](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#nose-como-llamarle)
+* [Basic file rules](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#basic-file-rules)
   * [Define guard](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#define-guard)
   * [Includes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#includes)
   * [Comments](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#comment-style)
@@ -222,7 +222,7 @@ Classes should have the next order ```public```, ```protected```, ```private```.
 Group similar declarations together.
 ### Struct or Class
 A struct should be used for objects that only carry data. If your object needs methods with usage other than setting or getting values you should use a Class instead.
-## Nose como llamarle
+## Basic file rules
 ### Define guard
 All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
