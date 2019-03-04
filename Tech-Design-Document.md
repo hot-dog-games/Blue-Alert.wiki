@@ -21,22 +21,22 @@
 # Code Style Guide
 This next content is a set of rules and recommendations that everyone in this project should read and follow to ensure consistency with the code and good readability over the project.
 ## Content
-* Naming
-  * Variables
-  * Constants
-  * Functions
-  * Enumerators
-* Formatting
-  * Line Length
-  * Conditionals
-  * Loop and Switch
-  * Pointers and Reference
-  * Functions
-  * Classes
-* Nose como llamarle
-  * Define guard
-  * Includes
-  * Comments
+* [Naming](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#naming)
+  * [Variables](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#variables)
+  * [Constants](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#constants)
+  * [Functions](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#functions)
+  * [Enumerators](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#enumerators)
+* [Formatting](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#formatting)
+  * [Line Length](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#line-length)
+  * [Conditionals](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#conditionals)
+  * [Loop and Switch](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#loop-and-switch)
+  * [Pointers and Reference](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#pointers-and-reference)
+  * [Functions](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#functions)
+  * [Classes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#classes)
+* [Nose como llamarle](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#nose-como-llamarle)
+  * [Define guard](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#define-guard)
+  * [Includes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#includes)
+  * [Comments](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#comment-style)
 ## Naming
 As a general rule, names should descriptive, a everyone should be able to read your variable name and understand what is it about.<br/>
 Try to avoid big abbreviations, as they usually make it hard to understand and a coder loses time trying to decipher the meaning behind it. If using an abbreviation, it should be a well known one.
@@ -177,8 +177,9 @@ private:
   int private_int;
 }
 ```
-## Seccion de nose donde poner estas cosas
-* All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
+## Nose como llamarle
+### Define guard
+All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
 #ifndef _EXAMPLE_H_
 #define _EXAMPLE_H_
@@ -187,8 +188,8 @@ private:
 
 #endif  // _EXAMPLE_H_
 ```
-
-* Include order should be the following: C library, C++ library, external libraries .h, this project .h.
+### Includes
+Include order should be the following: C library, C++ library, external libraries .h, this project .h.
 A blank line should be used to separate each section of the includes.
 ```
 #include <vector>
