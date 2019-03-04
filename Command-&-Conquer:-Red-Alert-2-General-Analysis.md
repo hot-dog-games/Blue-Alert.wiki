@@ -104,8 +104,6 @@ Ben Carville is a Major General in the U.S. Army. He was born and raised in Texa
 
 Eva Lee is the American adviser who mans most of the intelligence equipment, and briefs the player before most missions. During missions, she provides assistance, tips, and sometimes arranges for things to happen (units showing up, bases knowing about the Commander's arrival, etc). Despite the fact that she is merely an intelligence adviser, she is one of the most prominent characters in the game (she even shows a romantic interest in the player at the end of the Allied campaign). She is played by Athena Massey.
 
-<br>
-
 * **Special Agent Tanya Adams**
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/tanya_adams_image.jpg" width="150" height="135" align="left"/>
@@ -132,7 +130,7 @@ Alexander Romanov is the Premier of the Soviet Union, the leader after the death
 
 General Vladimir is a general for the Soviet Union. He has been with the Soviet Union for quite some time, making himself a loyal and experienced general. Premier Romanov favors General Vladimir, causing a conflict between the player (in the Soviet campaign) and Vladimir (as Romanov begins to favor the player more and more). He is played by Adam Greggor.
 
-
+<br>
 
 * **Lieutenant Zofia**
 
@@ -140,7 +138,7 @@ General Vladimir is a general for the Soviet Union. He has been with the Soviet 
 
 Zofia is the Russian intelligence adviser. She is technically the Soviet counterpart of Lieutenant Eva Lee. She differs from Eva in that she does not play a large role other than a military adviser. She is loyal and acclaimed in the Soviet Union; she especially displays this loyalty towards the player and Romanov. She is played by Aleksandra Kaniak.
 
-
+<br>
 
 * **Yuri**
 
