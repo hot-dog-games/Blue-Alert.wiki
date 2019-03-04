@@ -87,9 +87,12 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 * **President Michael Dugan** 
 
+![Dugan](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/Dugan_image.jpg)
+_President Michael Dugan._
+
 The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
 
-### Major General Ben Carville
+* **Major General Ben Carville**
 
 Ben Carville is a Major General in the U.S. Army. He was born and raised in Texas, as evidenced by his thick accent. He is a veteran from previous wars, including one with the Soviets (he was in the game Red Alert: Retaliation). In Red Alert 2 he is killed by the suicide bombing of a Crazy Ivan, but later in Yuri's Revenge is revived (due to a time travel twist). Barry Corbin plays Ben Carville.
 
