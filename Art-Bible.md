@@ -5,24 +5,32 @@ Besides, it will be a point of reference to know when and where each asset shoul
 # Index
 
 - [Art Style](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art-style)
-- [Art](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art)
+- [Character Art](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#character-art)
 
   * [Units](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#units)
-  * [Scenarios](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#scenarios)
-
-- User Interface(https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#user-interface)
+  
+- [Camera](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#camera)
+- [Color Palette](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#color-palette)
+- [User Interface](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#user-interface)
 
   * [Main Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible#main-menu)
   * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#in-game)
   * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pause-menu)
 
+- [References](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#references)
+
 # Art Style
 
-# Art
+Our game is located on a battlefield during the second world war. As you will able to see, the art implemented is characterized by being quite realistic, in order to to give the player a complete battle experience. 
+ 
+In order to have multiple units in the map the size of the trops will be "". 
+
+# Character Art
 
   ## Units
-  ## Scenarios
-
+  
+# Camera
+# Color Palette
 # User Interface
 Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI system, but applying a few changes to adapt it to our new game.
 
@@ -76,3 +84,5 @@ The color palette used in the In Game UI is very similar to the main menu's, so 
 
   ## Pause Menu
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/In_Game_UI_Pause_%20Menu_Explanation.jpg?raw=true)
+
+# References
