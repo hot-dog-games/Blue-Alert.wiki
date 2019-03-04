@@ -4,6 +4,7 @@ Besides, it will be a point of reference to know when and where each asset shoul
 
 # Index
 
+- [References](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#references)
 - [Art Style](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#art-style)
 - [Character Art](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#character-art)
 
@@ -17,14 +18,17 @@ Besides, it will be a point of reference to know when and where each asset shoul
   * [In Game](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#in-game)
   * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pause-menu)
 
-- [References](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#references)
+# References
+Our main artistic reference is the original Command & Conquer: Red Alert 2, which is the base of our videogame. As we wanted to create a different game, we decided to explore new references so that we had a wide framework to choose from.
+
+Games like "Civilization"""
 
 # Art Style
 
 Our game is located on a battlefield during the second world war. As you will able to see, the art implemented is characterized by being quite realistic, in order to to give the player a complete battle experience. 
- 
-In order to have multiple units in the map the size of the trops will be "". 
 
+During the game, in order to let the player see a large part of the map on the screen,
+ 
 # Character Art
 
   ## Units
@@ -85,4 +89,4 @@ The color palette used in the In Game UI is very similar to the main menu's, so 
   ## Pause Menu
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/In_Game_UI_Pause_%20Menu_Explanation.jpg?raw=true)
 
-# References
+
