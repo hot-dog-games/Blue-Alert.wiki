@@ -37,6 +37,7 @@ This next content is a set of rules and recommendations that everyone in this pr
   * [Short and Focused](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#short-and-focused)
   * [Reference arguments](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#reference-arguments)
 * [Classes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#classes)
+  * [Declaration Order](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#declaration-order)
   * [Struct or Class](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#struct-or-class)
 * [Basic file rules](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#basic-file-rules)
   * [Define guard](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#define-guard)
