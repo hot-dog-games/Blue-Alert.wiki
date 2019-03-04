@@ -143,7 +143,22 @@ void LongFunctionNameThatDoesSomething(int x, char c,
   ...
 }
 ```
-
+### Classes
+Class format should have the next order _public, _protected, _private. Also it should follow a declaration order of functions first, and have another _public, _protected, _private section for variables.
+```
+Class Example {
+public:
+  PublicFunction();
+private
+  PrivateFunction();
+public:
+  int public_int;
+protected:
+  int protected_int;
+private:
+  int private_int;
+}
+```
 ## Seccion de nose donde poner estas cosas
 * All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
 ```
