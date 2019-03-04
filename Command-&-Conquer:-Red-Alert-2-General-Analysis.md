@@ -128,7 +128,7 @@ Albert Einstein is the cause of many of the events in Red Alert 2, and its prede
 
 * **Premier Alexander Romanov**
 
-<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_romanov_image.jpg" width="150" height="135" align="left"/>
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/alex_romanov_image.png" width="150" height="135" align="left">
 
 Alexander Romanov is the Premier of the Soviet Union, the leader after the death of Joseph Stalin in Red Alert. Romanov is rather insane, but some of this eccentricity is due to his adviser being Yuri. Romanov has a small turtle named Sam, after Uncle Sam of the United States. Although he is portrayed as ruthless, Romanov is more of a comic relief character. In the Soviet campaign, Yuri gradually takes control of Romanov by slowly deteriorating his mental state. Alexander Romanov is played by Nicholas Worth.
 
