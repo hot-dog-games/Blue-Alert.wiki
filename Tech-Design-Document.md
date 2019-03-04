@@ -217,6 +217,9 @@ void SomethingFunction(int& x) {
 }
 ```
 ## Classes
+### Declaration Order
+Classes should have the next order ```public```, ```protected```, ```private```. Also it should follow a declaration order of functions first, and have another ```public```, ```protected```, ```private``` section for variables.
+Group similar declarations together.
 ### Struct or Class
 A struct should be used for objects that only carry data. If your object needs methods with usage other than setting or getting values you should use a Class instead.
 ## Nose como llamarle
