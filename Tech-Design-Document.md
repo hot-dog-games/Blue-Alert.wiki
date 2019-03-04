@@ -144,7 +144,7 @@ void LongFunctionNameThatDoesSomething(int x, char c,
 }
 ```
 ### Classes
-Class format should have the next order _public, _protected, _private. Also it should follow a declaration order of functions first, and have another _public, _protected, _private section for variables.
+Class format should have the next order ```public```, ```protected```, ```private```. Also it should follow a declaration order of functions first, and have another ```public```, ```protected```, ```private``` section for variables.
 ```
 Class Example {
 public:
