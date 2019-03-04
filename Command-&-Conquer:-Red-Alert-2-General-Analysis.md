@@ -84,6 +84,18 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 ### Main Characters
 
+| Name and image| |
+| --- | --- |
+| **President Michael Dugan** <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan_image.jpg" width="150" height="125" | The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
+ |
+| **Publisher**     | Dustin Browder    |
+| **Composer**      | Frank Klepacki    |
+| **Engine**        | Tiberian Sun modified |
+| **Last Version**        | 1.006 may 25 of 2001    |
+| **Platform**      | Microsoft Windows |
+| **Release date**  | 23-10-2000 in NA / 27-10-200 in EU |
+| **Genre**         | Real-Time-Strategy |
+
 
 * **President Michael Dugan** 
 
