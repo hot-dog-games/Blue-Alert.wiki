@@ -11,7 +11,7 @@
 * [Build Delivery Method](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#build-delivery-method)
 
 # Overview
-This document will take a look over the main functionalities needed for the game and an overall view of the class organization of the project. Also, inside we can find the Code Style Guide where all the basic rules and recommendations for the code style used in this project can be easily found. At the end of it, a version list can be found specifying what will each version of the game add untill the final version 1.0.
+This document will take a look over the main functionalities needed for the game and an overall view of the class organization of the project.<br/> Also, inside we can find the Code Style Guide where all the basic rules and recommendations for the code style used in this project can be easily found. <br/>At the end of it, a version list can be found specifying what will each version of the game add untill the final version 1.0.
 # Main Functionalities
 * Randomized map creation
 * Automated pathing and fighting of units
