@@ -4,7 +4,7 @@
 
     * [Music](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#music)
     * [Animations](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#animations)
-
+- [Technical Aspects]
 - [Implementation](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#implementation)
 - [Samples](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#samples)
  
@@ -54,7 +54,7 @@ As we will use the same soundtrack as the original of the game
 
 ### Music
 
-  * All the music played on the game is here.
+  * All the music played on the game is [here](https://github.com/hot-dog-games/Project-2/tree/wiki/Wiki/Media/Audio/Music).
 
 
 ### Units
