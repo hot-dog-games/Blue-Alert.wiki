@@ -24,7 +24,7 @@ This next content is a set of rules and recommendations that everyone in this pr
 * [Naming](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#naming)
   * [Variables](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#variables)
   * [Constants](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#constants)
-  * [Functions](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#functions)
+  * [Function Naming](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#function-naming)
   * [Enumerators](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#enumerators)
 * [Formatting](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#formatting)
   * [Line Length](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#line-length)
@@ -63,7 +63,7 @@ Constant variables should be named with uppercase and underscore between words.
 ```
 const int MAX_SPEED = 5;    // Good.
 ```
-### Functions
+### Function Naming
 Functions should start with a capital letter and have a capital letter for each new word.
 ```
 SpawnEntity()
