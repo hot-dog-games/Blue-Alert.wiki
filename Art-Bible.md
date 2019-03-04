@@ -19,10 +19,13 @@ Besides, it will be a point of reference to know when and where each asset shoul
   * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible/#pause-menu)
 
 # References
-Our main artistic reference is the original Command & Conquer: Red Alert 2, which is the base of our videogame. As we wanted to create a different game, we decided to explore new references so that we had a wide framework to choose from.
+Our main artistic reference is the original Command & Conquer: Red Alert 2, which is the base of our videogame. 
 
-Games like "Civilization"""
+As we wanted to create a different game, we decided to explore new references so that we had a wide framework to choose from.
+Many of our references come from games like "Civilization","Slide the Spire" and even "Clash Royal". Although they are games that do not have much relation between them, they are perfect since they contribute i different ways to our game.
 
+
+![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/References.jpg?raw=true)
 # Art Style
 
 Our game is located on a battlefield during the second world war. As you will able to see, the art implemented is characterized by being quite realistic, in order to to give the player a complete battle experience. 
@@ -34,7 +37,18 @@ During the game, in order to let the player see a large part of the map on the s
   ## Units
   
 # Camera
+To make our game more dynamic for the player we decided to implement two types of camera's view.
+
+On one hand, we decided to apply the orthogonal view in the start menus, options and pause menu. It is a basic camera style, which gives the player a feeling of stability and makes the UI compact.
+
+On the other hand, we have the camera "In game" where we applyied the isometric view. It is method for visually representing three-dimensional objects in two dimensions.  
+
+
+
+
 # Color Palette
+
+
 # User Interface
 Our idea is to preserve, the essence of the old and rustic C&C: Red Alert 2 UI system, but applying a few changes to adapt it to our new game.
 
