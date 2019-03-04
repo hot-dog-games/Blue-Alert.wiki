@@ -22,8 +22,11 @@ Besides, it will be a point of reference to know when and where each asset shoul
 Our main artistic reference is the original Command & Conquer: Red Alert 2, which is the base of our videogame. 
 
 As we wanted to create a different game, we decided to explore new references so that we had a wide framework to choose from.
-Many of our references come from games like "Civilization","Slide the Spire" and even "Clash Royal". Although they are games that do not have much relation between them, they are perfect since they contribute i different ways to our game.
+Many of our references come from games like "Civilization","Slide the Spire" and even "Clash Royal". Although they do not have much relation between them, they are perfect since they have contributed in different ways to complete our game.
 
+From "Civilization" and the original "C&C:Red Alert 2" we have taken the basic ideas to develop our maps and levels, construction of buildings and placement of troops.
+
+"Slide the Spire" gave us a clear idea of how to make the "Level Selection" design. From there came the idea of ​​having a tree (represents the battlefield) with different branches where each of them represented a combat attacking one of the parts of the enemy camp.
 
 ![](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/ART/Concept%20Art/References.jpg?raw=true)
 # Art Style
