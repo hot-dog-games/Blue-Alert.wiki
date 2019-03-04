@@ -31,8 +31,13 @@ This next content is a set of rules and recommendations that everyone in this pr
   * [Conditionals](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#conditionals)
   * [Loops and Switch](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#loops-and-switch)
   * [Pointer and Reference](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#pointer-and-reference)
-  * [Functions](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#functions)
-  * [Classes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#classes)
+  * [Function Format](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#function-format)
+  * [Class Format](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#class-format)
+* [Functions](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#functions)
+  * [Short and Focused](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#short-and-focused)
+  * [Reference arguments](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#reference-arguments)
+* [Classes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#classes)
+  * [Struct or Class](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#struct-or-class)
 * [Nose como llamarle](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#nose-como-llamarle)
   * [Define guard](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#define-guard)
   * [Includes](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document#includes)
@@ -147,7 +152,7 @@ int & i;
 int * i;
 int & i;
 ```
-### Functions
+### Function Format
 If the parameters of a function have long names, it has a large amount of them or the function name is quite long, the parameters should be split in different lines to ensure good readability.
 ```
 // Bad, hard to read
@@ -161,7 +166,7 @@ void LongFunctionNameThatDoesSomething(int x, char c,
   ...
 }
 ```
-### Classes
+### Class Format
 Class format should have the next order ```public```, ```protected```, ```private```. Also it should follow a declaration order of functions first, and have another ```public```, ```protected```, ```private``` section for variables.
 ```
 Class Example {
@@ -177,6 +182,43 @@ private:
   int private_int;
 }
 ```
+## Functions
+### Short and Focused
+Try to keep functions short and focused to the point. If your function does one too many things, you should probably split it.
+```
+// This example is a bit extreme but it gets to the point. Function does two different things.
+void AugmentAndDecrease(const int& x) {
+  x += AUGMENT_VALUE;
+  x -= DECREASE_VALUE;
+}
+// Good
+void AugmentAndDecrease(const int& x) {
+  Augment(x);
+  Decrease(x);
+}
+void Augment(const int& x) {
+  x += AUGMENT_VALUE;
+}
+void Decrease(const int& x) {
+  x -= DECREASE_VALUE;
+}
+```
+### Reference arguments
+When passing parameters by reference, they should be labeled as const aswell.
+```
+// Good
+void SomethingFunction(const int& x) {
+  ...
+}
+
+// Not that good
+void SomethingFunction(int& x) {
+  ...
+}
+```
+## Classes
+### Struct or Class
+A struct should be used for objects that only carry data. If your object needs methods with usage other than setting or getting values you should use a Class instead.
 ## Nose como llamarle
 ### Define guard
 All header files should use #define to prevent multiple inclusion. The format of the name should be __FILENAME_H_.
