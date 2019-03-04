@@ -84,19 +84,6 @@ After the attack, Yuri is found to be a traitor and a civil war engages. A battl
 
 ### Main Characters
 
-| | |
-| --- | --- |
-| **President Michael Dugan** <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan_image.jpg"> | The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tries to negotiate peace with the Soviets. He appears in many of the mission briefings, and even in one mission where he must be rescued (as he was mind-controlled in Washington, D.C.). In the Soviet campaign, he appears in one mission in San Antonio, Texas, where he must be mind-controlled. 
- |
-| **Publisher**     | Dustin Browder    |
-| **Composer**      | Frank Klepacki    |
-| **Engine**        | Tiberian Sun modified |
-| **Last Version**        | 1.006 may 25 of 2001    |
-| **Platform**      | Microsoft Windows |
-| **Release date**  | 23-10-2000 in NA / 27-10-200 in EU |
-| **Genre**         | Real-Time-Strategy |
-
-
 * **President Michael Dugan** 
 
 <img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/michael_dugan_image.jpg" width="150" height="125" align="left">
@@ -105,9 +92,13 @@ The President of the United States in Red Alert 2. Played by Ray Wise, Dugan tri
 
 * **Major General Ben Carville**
 
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/ben_carville_image.jpg" width="150" height="125" align="left">
+
 Ben Carville is a Major General in the U.S. Army. He was born and raised in Texas, as evidenced by his thick accent. He is a veteran from previous wars, including one with the Soviets (he was in the game Red Alert: Retaliation). In Red Alert 2 he is killed by the suicide bombing of a Crazy Ivan, but later in Yuri's Revenge is revived (due to a time travel twist). Barry Corbin plays Ben Carville.
 
-### Lieutenant Eva Lee
+* **Lieutenant Eva Lee**
+
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/eva_lee_image.jpg" width="150" height="125" align="left">
 
 Eva Lee is the American adviser who mans most of the intelligence equipment, and briefs the player before most missions. During missions, she provides assistance, tips, and sometimes arranges for things to happen (units showing up, bases knowing about the Commander's arrival, etc). Despite the fact that she is merely an intelligence adviser, she is one of the most prominent characters in the game (she even shows a romantic interest in the player at the end of the Allied campaign). She is played by Athena Massey.
 
