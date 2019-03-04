@@ -13,7 +13,7 @@
 # Overview
 # Main Functionalities
 * Randomized map creation
-* Automated pathing and figthing of units
+* Automated pathing and fighting of units
 * Unit and base upgrading
 * Energy based battle system
 
