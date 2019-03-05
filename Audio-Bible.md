@@ -29,7 +29,9 @@ As this game has no economic purpose, but educational, all audio rights are rese
    We have distributed them, so each part of the gameplay has a music 
    that maches with it. 
 
- * Technical Aspects:
+ * Technical Aspects: All the music tracks played on our game, have been downloaded from different web sites, with the "ogg" format, since it is the one we have worked with. 
+
+We decided to separate all the tracks as individual, so it would be easier to implement them in different layers.
 
  * Implementation: As a principal layer, we will always have the music palying, on top of it, will be applied the 
    character's (enemies and friendly units) sounds along with the UI's. 
