@@ -65,11 +65,11 @@ _The HotDogGames team._
 ---
 # Index
 * [Home](https://github.com/hot-dog-games/Project-2/wiki/Home)
-* [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis)
-* [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document)
-* [Audio Bible](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible)
-* [Art Bible](https://github.com/hot-dog-games/Project-2/wiki/Art-Bible)
-* [Tech Design Document](https://github.com/hot-dog-games/Project-2/wiki/Tech-Design-Document)
+* [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/2.--Command-&-Conquer:-Red-Alert-2-General-Analysis)
+* [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/4.--User-Interface-Document)
+* [Audio Bible](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible)
+* [Art Bible](https://github.com/hot-dog-games/Project-2/wiki/6.--Art-Bible)
+* [Tech Design Document](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document)
 
 # Social Media
 
