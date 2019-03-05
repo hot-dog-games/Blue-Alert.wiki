@@ -28,6 +28,3 @@
   * [References](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#References)
   * [Implementation](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Implementation)
   * [Samples](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Samples)
-    * [Music](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Music)
-    * [Units](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Units)
-    * [Animations](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Animations)
