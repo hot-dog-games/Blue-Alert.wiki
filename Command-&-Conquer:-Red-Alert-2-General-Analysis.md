@@ -14,9 +14,9 @@
     * [4.1 Rise of Nations](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Rise-of-Nations)
     * [4.2 Age of Mythology](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Age-of-Mythology)
     * [4.3 Age of Empires](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Age-of-Empires)
-    * [4.4 ](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Similar-Games)
-    * [4.5 ](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Similar-Games)
-    * [4.6 ](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Similar-Games)
+    * [4.4 Halo Wars](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Halo-Wars)
+    * [4.5 Civilization](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Civilization)
+    * [4.6 Empire Earth](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Empire-Earth)
   * [5. Technical Profile](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Technical-Profile)
   * [6. Market Positioning](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Market-Positioning)
 
