@@ -270,39 +270,39 @@ Also, if a bug is found on a release thats already in master, we will branch a h
 
 # Version List
 ### 0.1
-> Predefined Map
-> Map to Encounter Transition
+> Predefined Map<br/>
+> Map to Encounter Transition<br/>
 > Allied and Enemy Core
 ### 0.2
-> Basic Unit
-> Unit Spawn
+> Basic Unit<br/>
+> Unit Spawn<br/>
 > Energy System
 ### 0.3
-> Unit Basic Movement
-> Unit Attack
+> Unit Basic Movement<br/>
+> Unit Attack<br/>
 > Deck System
 ### 0.4
-> Simple Opponent AI
-> Building System
+> Simple Opponent AI<br/>
+> Building System<br/>
 > Buff System
 ### 0.5
-> Win/Lose
-> Unit at end of combat
+> Win/Lose<br/>
+> Unit at end of combat<br/>
 > Combat streak
 ### 0.6
-> AI Difficulty System
-> Unit Upgrade
-> Building Upgrade
+> AI Difficulty System<br/>
+> Unit Upgrade<br/>
+> Building Upgrade<br/>
 > More Units
 ### 0.7
-> Mercenary Shop
-> Random Map Generation
+> Mercenary Shop<br/>
+> Random Map Generation<br/>
 > More Units
 ### 0.8
-> Final Boss
+> Final Boss<br/>
 > All Units
 ### 0.9
-> Bug Fixing
+> Bug Fixing<br/>
 > Polish
 ### 1.0
 > Bug Fixing
