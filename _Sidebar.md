@@ -21,7 +21,7 @@
   * [Pause Menu](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#Pause-Menu)
   * [In-Game](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#In-Game)
   * [End Game Screen](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#End-Game-Screen)
-* [Audio Bible](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible)
+* [Audio Bible](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible)
   * [Description](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Description)
     * [Music](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Music)
     * [Animations](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#Animations)
