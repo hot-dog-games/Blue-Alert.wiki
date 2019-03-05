@@ -55,4 +55,4 @@
   * [External Libraries](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#External-Libraries)
   * [Target Hardware](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Target-Hardware)
   * [Performance Budget](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Performance-Budget)
-  * [Build Delivery Method](https://github.com/hot-dog-games/Project-2/wiki/7.---Tech-Design-Document#Build-Delivery-Method)
+  * [Build Delivery Method](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Build-Delivery-Method)
