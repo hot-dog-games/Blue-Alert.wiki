@@ -3,7 +3,7 @@
   * [Command & Conquer: Our version](https://github.com/hot-dog-games/Project-2/wiki/Home#Command-and-Conquer-Our-Version)
   * [About us](https://github.com/hot-dog-games/Project-2/wiki/Home#HotDogGames)
   * [Social Media](https://github.com/hot-dog-games/Project-2/wiki/Home#Social-Media)
-* [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis)
+* [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/2.--Command-&-Conquer:-Red-Alert-2-General-Analysis)
   * [The RTS genre](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#The-RTS-genre)
   * [Command & Conquer: Red Alert 2](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Command-&-Conquer:-Red-Alert-2)
     * [1. History of the game](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#History-of-the-game)
