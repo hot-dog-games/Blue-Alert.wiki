@@ -330,4 +330,4 @@ For external libraries we will use the following:
 The game will run at capped 60 frames per second.
 # Build Delivery Method
 AppVeyor will be used to create a new build for every new feature that is added to the development branch for testing purposes. When a release branch is created, it will also create new build for every new commit there.
-<br/>As for release, it will create a new one for each commit to master, as it's the branch where the releases will be.
+<br/>Also we will setup Github Deployment where every new commit to master will create a new build and publish it to Github Releases on our repository.
