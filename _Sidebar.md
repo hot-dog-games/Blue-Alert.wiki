@@ -18,3 +18,8 @@
     * [4. Similar Games](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Similar-Games)
     * [5. Technical Profile](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Technical-Profile)
     * [6. Market Positioning](https://github.com/hot-dog-games/Project-2/wiki/Command-&-Conquer:-Red-Alert-2-General-Analysis#Market-Positioning)
+* [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document)
+  * [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#Main-Menu)
+  * [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#Pause-Menu)
+  * [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#In-Game)
+  * [User Interface Document](https://github.com/hot-dog-games/Project-2/wiki/User-Interface-Document#End-Game-Screen)
