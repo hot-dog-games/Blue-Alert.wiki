@@ -270,15 +270,42 @@ Also, if a bug is found on a release thats already in master, we will branch a h
 
 # Version List
 ### 0.1
+> Predefined Map
+> Map to Encounter Transition
+> Allied and Enemy Core
 ### 0.2
+> Basic Unit
+> Unit Spawn
+> Energy System
 ### 0.3
+> Unit Basic Movement
+> Unit Attack
+> Deck System
 ### 0.4
+> Simple Opponent AI
+> Building System
+> Buff System
 ### 0.5
+> Win/Lose
+> Unit at end of combat
+> Combat streak
 ### 0.6
+> AI Difficulty System
+> Unit Upgrade
+> Building Upgrade
+> More Units
 ### 0.7
+> Mercenary Shop
+> Random Map Generation
+> More Units
 ### 0.8
+> Final Boss
+> All Units
 ### 0.9
+> Bug Fixing
+> Polish
 ### 1.0
+> Bug Fixing
 # External Software
 The external software used for the development of this project will be the next one:
 * Visual Studio 2017
