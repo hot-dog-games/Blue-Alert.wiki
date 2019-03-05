@@ -207,9 +207,9 @@ _Rise of Nations in-game image._
 
 Have you ever wondered what it would be like to manage a whole kingdom, a city or a territory and wage wars against the enemies to either conquer them or to loot their resources, survive and flourish an amazing and prosperous civilization? Well if you want to experience an amazing…
 
-### Age of Mithology
+### Age of Mythology
 
-![ageofmithology](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/age_of_mythology_image.jpg)
+![ageofmythology](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/age_of_mythology_image.jpg)
 
 _Age of Mithology in-game image._
 
