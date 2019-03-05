@@ -2,8 +2,8 @@
 
 - [Description](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#description)
 
-    * [Music](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#music)
-    * [Sound Design](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#animations)
+   * [Music](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#music)
+   * [Sound Design](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#animations)
 - Technical Aspects
 - [Implementation](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#implementation)
 - [Samples](https://github.com/hot-dog-games/Project-2/wiki/Audio-Bible#samples)
@@ -21,7 +21,7 @@ As this game has no economic purpose, but educational, all audio rights are rese
 
 ### Music
 
- We have choosen to maintain the same soundtrack because it has the power to keep the player immersed on the battel and it fits perfectly with the game we want to create.
+ We have choosen to maintain the soundtrack used in the original C&C because it has the power to keep the player immersed on the battel and it fits perfectly with the game we want to create.
 
  * Style: The themes implemented are classified as heavy metal. The 
    player will be able to listen to heavy metal guitar's solos 
@@ -34,15 +34,19 @@ As this game has no economic purpose, but educational, all audio rights are rese
    We decided to separate all the tracks as individual, so it would be 
    easier to implement them in different layers.
 
- * Implementation: As a principal layer, we will always have the music palying, on top of it, will be applied the 
+ * Implementation: As a principal layer, we will always have the music 
+   palying, on top of it, will be applied the 
    character's (enemies and friendly units) sounds along with the UI's. 
 
 
 
-### Animations
-
+### Sound Design
+ ""
  * Allied & enemy units: All the units will have their own sounds.
- 
+ * Ambience: As the action is developed in a battlefield, we haved decided to implement sound effects that will help the player believe he/she is in a real war. (se ha de mirar) 
+ * Weapons/Items:
+ * Enemies:
+ * Visual Effects:
  
 
 # References
