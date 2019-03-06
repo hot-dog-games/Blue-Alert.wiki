@@ -1,4 +1,4 @@
-# Command and Conquer Our Version
+# Command and Conquer: Blue Alert
 
 ![gameimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candcourgame_image.jpg?raw=true)
 _Command and Conquer: Red Alert 2 promotional image._
