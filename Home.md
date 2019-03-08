@@ -70,6 +70,7 @@ _The HotDogGames team._
 * [Audio Bible](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible)
 * [Art Bible](https://github.com/hot-dog-games/Project-2/wiki/6.--Art-Bible)
 * [Tech Design Document](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document)
+* [QA Plan](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan)
 
 # Social Media
 
