@@ -1,6 +1,6 @@
 # Index
 * [Home](https://github.com/hot-dog-games/Project-2/wiki/Home)
-  * [Command & Conquer: Our version](https://github.com/hot-dog-games/Project-2/wiki/Home#Command-and-Conquer-Our-Version)
+  * [Command & Conquer: Blue Alert](https://github.com/hot-dog-games/Project-2/wiki/Home#Command-and-Conquer-Our-Version)
   * [About us](https://github.com/hot-dog-games/Project-2/wiki/Home#HotDogGames)
   * [Social Media](https://github.com/hot-dog-games/Project-2/wiki/Home#Social-Media)
 * [Command & Conquer: Red Alert 2 General Analysis](https://github.com/hot-dog-games/Project-2/wiki/2.--Command-&-Conquer:-Red-Alert-2-General-Analysis)
