@@ -117,5 +117,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
+<div align="center">
 [<img src="https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/arrow%20right.png?raw=true" width="40" height="40">](https://github.com/hot-dog-games/Project-2/wiki/2.--Command-&-Conquer:-Red-Alert-2-General-Analysis)
+</div>
