@@ -67,3 +67,5 @@
   * [Tools used](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#tools-used)
   * [Bug properties](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#bug-properties)
   * [Process for Quality Testing](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#process-for-quality-testing)
+
+* [Production Plan](https://github.com/hot-dog-games/Project-2/wiki/9.-Production-Plan)
