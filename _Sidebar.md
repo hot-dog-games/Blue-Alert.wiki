@@ -52,3 +52,10 @@
   * [Target Hardware](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Target-Hardware)
   * [Performance Budget](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Performance-Budget)
   * [Build Delivery Method](https://github.com/hot-dog-games/Project-2/wiki/7.--Tech-Design-Document#Build-Delivery-Method)
+
+* [QA Plan](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan)
+  * [Workflow](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#workflow)
+  * [Milestone delivery protocol](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#milestone-delivery-protocol)
+  * [Tools used](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#tools-used)
+  * [Bug properties](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#bug-properties)
+  * [Process for Quality Testing](https://github.com/hot-dog-games/Project-2/wiki/8.--QA-Plan#process-for-quality-testing)
