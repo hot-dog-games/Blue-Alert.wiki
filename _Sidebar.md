@@ -31,6 +31,7 @@
     * [Soundtracks](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible#Soundtracks)
     * [Units](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible#Units)
     * [Sound Design](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible#Sound-Design-1)
+  * [Technical Guidelines](https://github.com/hot-dog-games/Project-2/wiki/5.--Audio-Bible#Technical-Guidelines)
 * [Art Bible](https://github.com/hot-dog-games/Project-2/wiki/6.--Art-Bible)
   * [References](https://github.com/hot-dog-games/Project-2/wiki/6.--Art-Bible#References)
   * [Art Style](https://github.com/hot-dog-games/Project-2/wiki/6.--Art-Bible#Art-Style)
