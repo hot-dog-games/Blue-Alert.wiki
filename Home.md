@@ -3,7 +3,7 @@
 ![gameimage](https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/candcourgame_image.jpg?raw=true)
 _Command and Conquer: Red Alert 2 promotional image._
 
-Command and Conquer: Blue Alert is a strategy game that combines elements of Deck-building and Tower Defense, the goal of the game is to simplify the classic strategy of an RTS to the point where it becomes an accessible game for a casual player, looking for fast games of 15-20 min. The game consists of two phases; the military strategy phase where the player builds his army, improves it and decides where to attack, and then, there is the combat phase, where the player deploys his units to attack the enemy's core. The assets and some mechanics are from Command and Conquer: Red Alert 2.
+Command and Conquer: Blue Alert is a strategy game that combines elements of Deck-building and Tower Defense, the goal of the game is to simplify the classic strategy of an RTS to the point where it becomes an accessible game for a casual player, looking for fast games. The game consists of two phases; the military strategy phase where the player builds his army, improves it and decides where to attack, and then, there is the combat phase, where the player deploys his units to attack the enemy's core. The assets and some mechanics are from Command and Conquer: Red Alert 2.
 
 # HotDogGames
 
