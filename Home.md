@@ -23,7 +23,7 @@ _The HotDogGames team._
 ---
 ### Manager: Albert Cayuela
 
-<img src= "" width="250" height="250">
+<img src= "https://github.com/hot-dog-games/Project-2/blob/wiki/Wiki/Media/Images/Home_and_Original_Game/albert_image.jpg" width="250" height="290">
 
 * GitHub account: [AlbertCayuela](https://github.com/AlbertCayuela)
 ---
