@@ -22,6 +22,8 @@
     * [Objectives](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Objectives)
     * [Win/Loss Conditions](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Win/Loss-Conditions)
   * [Gameplay Features](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Gameplay-Features)
+    * [Military strategy phase](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Military-strategy-phase-1)
+    * [Combat phase](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-DocumentCombat-phase-1)
   * [Rewards](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Rewards)
   * [Maps](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Maps)
   * [Troops](https://github.com/hot-dog-games/Project-2/wiki/3.-Game-Design-Document#Troops)
