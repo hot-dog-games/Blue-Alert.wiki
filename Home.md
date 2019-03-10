@@ -25,7 +25,7 @@ _The HotDogGames team._
 
 <img src= "" width="250" height="250">
 
-* GitHub account:
+* GitHub account: [AlbertCayuela](https://github.com/AlbertCayuela)
 ---
 ### QA: Alexandru Cercel
 
